@@ -10,5 +10,6 @@ The following is a very simple Bmad lattice
     lat: line = (d)
     use, lat
 
-
+Create a file 'lat.bmad' and run tao:
+    >tao -lat lat.bmad
  
