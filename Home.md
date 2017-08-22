@@ -5,4 +5,4 @@ Welcome to the bmad-school wiki!
 Exercise 1: [[Simple Bmad lattice|Simple-Bmad-lattice]]
 
 
-[Introduction to Bmad](files/Bmad-Intro.pptx)
+[Introduction to Bmad talk](files/Bmad-Intro.pptx)
