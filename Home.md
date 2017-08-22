@@ -4,4 +4,5 @@ Welcome to the bmad-school wiki!
 
 Exercise 1: [[Simple Bmad lattice|Simple-Bmad-lattice]]
 
-Hello World!
+
+[Introduction to Bmad](files/Bmad-Intro.pptx)
