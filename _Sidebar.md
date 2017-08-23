@@ -1,1 +1,1 @@
-Exercise 1: [[Simple Bmad lattice / Introduction to Tao|Simple-Bmad-lattice]]
+Exercise 1: [[Introduction to Bmad/Tao|Simple-Bmad-lattice]]
