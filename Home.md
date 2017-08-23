@@ -4,5 +4,5 @@
 
 Exercise 1: [Introduction to Bmad & Tao](Simple-Bmad-lattice)
 
-
+Exercise 2: [Plotting in Tao](Plotting)
 
