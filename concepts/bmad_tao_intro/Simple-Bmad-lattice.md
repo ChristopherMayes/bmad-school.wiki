@@ -17,5 +17,5 @@ Using the above as content, create a file 'lat.bmad' and run tao:
      > tao -lat lat.bmad
 
 
-
+[[concepts/bmad_tao_intro/tao.gif]]
  
