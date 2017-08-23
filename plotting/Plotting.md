@@ -57,21 +57,33 @@ Using the above as content, create a file 'lat.bmad' and run tao on the command 
     r14                 <-->                      0.00  1.00  0.79  1.00
     ... etc...
 
-<img src="https://github.com/ChristopherMayes/bmad-school/wiki/intro_bmad_tao/plot-page.gif" width = "400">
+The Plot Window is divided up into regions:
+
+<img src="https://github.com/ChristopherMayes/bmad-school/wiki/plotting/plot-page.gif" width = "400">
 
 ***
 ### **Place a Template Plot on the Plot Window**
 
     Tao> place r22 floor_plan
 
-<img src="https://github.com/ChristopherMayes/bmad-school/wiki/intro_bmad_tao/floor.gif" width="400"></img>
+<img src="https://github.com/ChristopherMayes/bmad-school/wiki/plotting/floor.gif" width="400"></img>
 
+Example place commands:
+
+    Tao> place r22 none    ! Clear a region
+    Tao> place * none      ! Clear all regions
 
 ***
 ### **Scale a Plot**
 
-		Tao> scale beta 
+		Tao> scale beta 0 20  ! Set y_min = 0, y_max = 20
+		Tao> scale r22 0 20   ! Same as above
+		Tao> scale beta       ! Tao will calculate nice bounds
+		Tao> scale all        ! "all" = all plots
+		Tao> scale            ! Same as "scale all"
 
+		Tao> x_scale beta 0.8 1.0   ! Scale horizontal axis
+		Tao> xy_scale floor_plan    ! Combined scale and x_scale.
 
 
 
