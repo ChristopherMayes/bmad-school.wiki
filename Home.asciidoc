@@ -5,4 +5,4 @@
 Exercise 1: [Introduction to Bmad & Tao](Simple-Bmad-lattice)
 
 
-
+<img src="https://github.com/ChristopherMayes/bmad-school/blob/master/aaa.gif" width="48"></img> 
