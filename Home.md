@@ -1,8 +1,9 @@
-## **Welcome to the bmad-school wiki!**
+# **Welcome to the bmad-school wiki!**
 
-Talk: [Introduction to Bmad & Tao](files/Bmad-Tao-Intro.pptx)
+### **Talks:** 
+* [Introduction to Bmad & Tao](files/Bmad-Tao-Intro.pptx)
 
-Exercise 1: [Introduction to Bmad & Tao](Simple-Bmad-lattice)
-
-Exercise 2: [Plotting in Tao](Plotting)
-
+### **Bmad / Tao Concepts:**
+* [Introduction to Bmad & Tao](Simple-Bmad-lattice)
+* [Plotting in Tao](Plotting)
+* [Model, Design & Base Lattices](Model-Design-and-Base-Lattices)
