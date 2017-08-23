@@ -18,7 +18,7 @@ Using the above as content, create a file 'lat.bmad' and run tao on the command 
 
      > tao -lat lat.bmad
 
-<img src="https://github.com/ChristopherMayes/bmad-school/wiki/concepts/bmad_tao_intro/tao.gif" width="400"></img>
+<img src="https://github.com/ChristopherMayes/bmad-school/wiki/concepts/intro_bmad_tao/init.gif" width="400"></img>
 
  
 ***
@@ -109,38 +109,38 @@ Note: "show lat" (like many other commands) has lots of optional parameters to c
 ***
 ### **Show Plot Page Parameters**
 
-  Tao> show plot
-  plot_page parameters:
-    %size                         = 500     600
-    %n_curve_pts                  = 401
-    %text_height                  = 12.000
-  ... etc...
+    Tao> show plot
+    plot_page parameters:
+      %size                         = 500     600
+      %n_curve_pts                  = 401
+      %text_height                  = 12.000
+    ... etc...
 
-  Templates:
-     Plot                                    Description
-     ----------------------------            -------------------
-     alpha                                   Twiss alpha function
-     b_div_curl                              Magnetic Field Divergence and Curl along orbit
-     b_field                                 Magnetic Field Along Orbit
-     beta                                    Twiss beta function
-     bunch_sigma_xy                          Bunch transverse sigmas
-     bunch_R1_R2                             Bunch phase space plot. R1, R2 -> x, px, y, py, z, or pz. EG: bunch_z_pz
-     cbar                                    Cbar coupling matrix
-     dbeta                                   Chromatic normalized beta beat
-  ... etc...
+    Templates:
+       Plot                                    Description
+       ----------------------------            -------------------
+       alpha                                   Twiss alpha function
+       b_div_curl                              Magnetic Field Divergence and Curl along orbit
+       b_field                                 Magnetic Field Along Orbit
+       beta                                    Twiss beta function
+       bunch_sigma_xy                          Bunch transverse sigmas
+       bunch_R1_R2                             Bunch phase space plot. R1, R2 -> x, px, y, py, z, or pz. EG: bunch_z_pz
+       cbar                                    Cbar coupling matrix
+       dbeta                                   Chromatic normalized beta beat
+    ... etc...
 
-                                                 Location on Page
-  Plot Region         <-->  Plot                 x1    x2    y1    y2
-  -----------               -----------------------------------------
-  layout              <-->  lat_layout          0.00  1.00  0.00  0.15
-  r11                 <-->                      0.00  1.00  0.15  1.00
-  r12                 <-->                      0.00  1.00  0.58  1.00
-  r22                 <-->                      0.00  1.00  0.15  0.58
-  r13                 <-->  beta                0.00  1.00  0.72  1.00
-  r23                 <-->  dispersion          0.00  1.00  0.43  0.72
-  r33                 <-->  orbit               0.00  1.00  0.15  0.43
-  r14                 <-->                      0.00  1.00  0.79  1.00
-  ... etc...
+                                                   Location on Page
+    Plot Region         <-->  Plot                 x1    x2    y1    y2
+    -----------               -----------------------------------------
+    layout              <-->  lat_layout          0.00  1.00  0.00  0.15
+    r11                 <-->                      0.00  1.00  0.15  1.00
+    r12                 <-->                      0.00  1.00  0.58  1.00
+    r22                 <-->                      0.00  1.00  0.15  0.58
+    r13                 <-->  beta                0.00  1.00  0.72  1.00
+    r23                 <-->  dispersion          0.00  1.00  0.43  0.72
+    r33                 <-->  orbit               0.00  1.00  0.15  0.43
+    r14                 <-->                      0.00  1.00  0.79  1.00
+    ... etc...
 
 <img plot-region-image width = "400">
 
@@ -149,7 +149,7 @@ Note: "show lat" (like many other commands) has lots of optional parameters to c
 
     Tao> place r22 floor_plan
 
-<img floor-plan-plot width = "400">
+"https://github.com/ChristopherMayes/bmad-school/wiki/concepts/intro_bmad_tao/floor.gif" width="400"></img>
 
 
 ***
