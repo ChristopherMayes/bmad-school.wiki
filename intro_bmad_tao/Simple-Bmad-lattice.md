@@ -149,7 +149,7 @@ Note: "show lat" (like many other commands) has lots of optional parameters to c
 
     Tao> place r22 floor_plan
 
-"https://github.com/ChristopherMayes/bmad-school/wiki/intro_bmad_tao/floor.gif" width="400"></img>
+<img src="https://github.com/ChristopherMayes/bmad-school/wiki/intro_bmad_tao/floor.gif" width="400"></img>
 
 
 ***
