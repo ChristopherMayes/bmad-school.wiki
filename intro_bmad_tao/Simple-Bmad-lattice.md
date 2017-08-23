@@ -142,7 +142,7 @@ Note: "show lat" (like many other commands) has lots of optional parameters to c
     r14                 <-->                      0.00  1.00  0.79  1.00
     ... etc...
 
-<img plot-region-image width = "400">
+<img src="https://github.com/ChristopherMayes/bmad-school/wiki/intro_bmad_tao/plot-page.gif" width = "400">
 
 ***
 ### **Place a Template Plot on the Plot Window**
