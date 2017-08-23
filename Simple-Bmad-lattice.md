@@ -13,6 +13,9 @@ The following is a very simple Bmad lattice:
     use, lat
 
 Using the above as content, create a file 'lat.bmad' and run tao:
-    > tao -lat lat.bmad
+
+     > tao -lat lat.bmad
+
+
 
  
