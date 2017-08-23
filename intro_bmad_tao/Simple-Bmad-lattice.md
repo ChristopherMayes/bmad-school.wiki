@@ -142,6 +142,8 @@ Note: "show lat" (like many other commands) has lots of optional parameters to c
     r14                 <-->                      0.00  1.00  0.79  1.00
     ... etc...
 
+The plot window is divided up into regions:
+
 <img src="https://github.com/ChristopherMayes/bmad-school/wiki/intro_bmad_tao/plot-page.gif" width = "400">
 
 ***
