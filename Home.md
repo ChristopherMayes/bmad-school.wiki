@@ -1,4 +1,4 @@
-**Welcome to the bmad-school wiki!**
+## **Welcome to the bmad-school wiki!**
 
 [Introduction to Bmad & Tao talk](files/Bmad-Tao-Intro.pptx)
 
