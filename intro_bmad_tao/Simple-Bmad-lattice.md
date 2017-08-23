@@ -18,7 +18,7 @@ Using the above as content, create a file 'lat.bmad' and run tao on the command 
 
      > tao -lat lat.bmad
 
-<img src="wiki/intro_bmad_tao/init.gif" width="400"></img>
+<img src="https://github.com/ChristopherMayes/bmad-school/wiki/intro_bmad_tao/init.gif" width="400"></img>
 
  
 ***
@@ -105,7 +105,6 @@ Note: "show lat" (like many other commands) has lots of optional parameters to c
       X:       0.00000000     0.00000000               | Particle [sec]:      3.34000451E-09  E_tot;  1.0000E+07
       Y:       0.00000000     0.00000000               | Part-Ref [sec]:      0.00000000E+00  PC:     9.9869E+06
       Z:       0.00000000     0.00000000               | (Ref-Part)*Vel [m]:  0.00000000E+00  Beta:    0.998694
-
 
 
 
