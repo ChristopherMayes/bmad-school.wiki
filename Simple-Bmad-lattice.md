@@ -1,4 +1,4 @@
-The following is a very simple Bmad lattice
+The following is a very simple Bmad lattice:
 
     beginning[beta_a] = 10.   ! m
     beginning[beta_b] = 10.   ! m
@@ -6,10 +6,13 @@ The following is a very simple Bmad lattice
     parameter[geometry] = open
 
     d: drift, L = 1
+    b: sbend, L = 0.5, g = 0.1, e1 = 0.01, e2 = 0.02
+    q: quadrupole, L = 0.6, k1 = 0.23
 
-    lat: line = (d)
+    lat: line = (d, b, q)
     use, lat
 
-Create a file 'lat.bmad' and run tao:
-    >tao -lat lat.bmad
+Using the above as content, create a file 'lat.bmad' and run tao:
+    > tao -lat lat.bmad
+
  
