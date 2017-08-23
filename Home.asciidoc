@@ -1,0 +1,10 @@
+**Welcome to the bmad-school wiki!**
+
+[Introduction to Bmad & Tao talk](files/Bmad-Tao-Intro.pptx)
+
+Exercise 1: [Introduction to Bmad & Tao](Simple-Bmad-lattice)
+
+
+<img src="https://github.com/ChristopherMayes/bmad-school/blob/master/aaa.gif" width="48"></img> 
+
+[[https://github.com/ChristopherMayes/bmad-school/blob/master/aaa.gif]]
