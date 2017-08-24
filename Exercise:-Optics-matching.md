@@ -47,8 +47,23 @@ To easily reset the lattice:
 
 <img src="https://github.com/ChristopherMayes/bmad-school/wiki/example1/chicane_layout.png" width="600"></img>
 
-Now repeat the optimization from step 3)
+Now repeat the optimization from step 3). Once you have a nice solution, you can get the values in a Bmad lattice format with:
 
-   
+    Tao> show var -bmad -good
 
+This will print to the screen, as in :
+    
+    Tao> show var -bmad -good
+    Q1[K1] =   0.00000000000000E+00
+    Q2[K1] =   0.00000000000000E+00
+    Q3[K1] =   0.00000000000000E+00
+    Q4[K1] =   0.00000000000000E+00
+    Q5[K1] =   0.00000000000000E+00
+    Q6[K1] =   0.00000000000000E+00
+
+ To save directly to a file, add the write option:
+
+    Tao> show -write solution.bmad var -bmad -good
+
+  
 
