@@ -31,16 +31,19 @@ Notes:
 ***
 ### **Bend Elements**
 
- <img src="https://github.com/ChristopherMayes/bmad-school/wiki/lattice_elements/bend.gif" width="400"></img>
+ <img src="https://github.com/ChristopherMayes/bmad-school/wiki/lattice_elements/bend.gif" width="600"></img>
 
 Main Bend parameters are:
-* angle  -- Bending angle.
-* rho    -- Bending radius.
-* g      -- Bending strength = 1 / rho.
-* l      -- length of element. Note: rbends use chord length for l!
-* e1/e2  -- Face rotation angles
+
+|            |                             |
+|   -----    | ----                        |
+| **angle**  | Bending angle &alpha;.      |
+| **rho**    | Bending radius.             |
+| **g**      | Bending strength = 1 / rho. |
+| **l**      | length of element. Note: For an **rbend**, **l**  is the chord length!  |
+| **e1/e2**  | Face rotation angles        |
 
 Notes:
-* angle, rho, g and l are not all independent. You must specify two and only two (and not rho and g together) and Bmad will compute the other two.
-* Internally, Bmad converts all rbends to sbends. Never search for rbends when running Tao. You will not find any.
-* When an rbend is converted to an sbend, l -> l_chord.
+* **angle**, **rho**, **g** and **l** are not all independent. You must specify two and only two (and not **rho** and **g** together) and Bmad will compute the other two.
+* Internally, Bmad converts all **rbends** to **sbends**. Never search for **rbends** when running Tao. You will not find any.
+* When an **rbend** is converted to an **sbend**, **l** -> **l_chord**.
