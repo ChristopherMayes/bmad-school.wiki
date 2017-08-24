@@ -18,9 +18,12 @@ Using the above as content, create a file 'lat.bmad' and run tao on the command 
 
      > tao -lat lat.bmad
 
+A plot window should be created looking like:
+
 <img src="https://github.com/ChristopherMayes/bmad-school/wiki/intro_bmad_tao/init.gif" width="400"></img>
 
- 
+Note: Use the **-no_plot** option when starting Tao to avoid creating a plot window.
+
 ***
 ### **To get a list of Tao commands**
 
@@ -44,14 +47,14 @@ Using the above as content, create a file 'lat.bmad' and run tao on the command 
 
     Tao> show lat
           Values at End of Element:
-     Index  name      key                       s       l    beta     phi    eta  orbit     beta     phi    eta  orbit    Track_State  lord_status
+     Index  name      key                       s       l    beta     phi    eta  orbit     beta     phi    eta  orbit    Track_State
                                                                 a       a      a  x [mm]       b       b      b  y [mm]
-         0  BEGINNING Beginning_Ele         0.000     ---   10.00   0.000   0.00   0.000   10.00   0.000   0.00   0.000   Alive        NOT_A_LORD
-         1  D         Drift                 0.500   0.500   10.03   0.050   0.00   0.000   10.03   0.050   0.00   0.000   Alive        NOT_A_LORD
-         2  B         Sbend                 1.000   0.500    7.87   0.104   0.12   0.000   10.00   0.100   0.00   0.000   Alive        NOT_A_LORD
-         3  Q         Quadrupole            1.600   0.600    3.50   0.217   0.40   0.000   10.64   0.159   0.00   0.000   Alive        NOT_A_LORD
-         4  END       Marker                1.600   0.000    3.50   0.217   0.40   0.000   10.64   0.159   0.00   0.000   Alive        NOT_A_LORD
-     Index  name      key                       s       l    beta     phi    eta  orbit     beta     phi    eta  orbit    Track_State  lord_status
+         0  BEGINNING Beginning_Ele         0.000     ---   10.00   0.000   0.00   0.000   10.00   0.000   0.00   0.000   Alive
+         1  D         Drift                 0.500   0.500   10.03   0.050   0.00   0.000   10.03   0.050   0.00   0.000   Alive
+         2  B         Sbend                 1.000   0.500    7.87   0.104   0.12   0.000   10.00   0.100   0.00   0.000   Alive
+         3  Q         Quadrupole            1.600   0.600    3.50   0.217   0.40   0.000   10.64   0.159   0.00   0.000   Alive
+         4  END       Marker                1.600   0.000    3.50   0.217   0.40   0.000   10.64   0.159   0.00   0.000   Alive
+     Index  name      key                       s       l    beta     phi    eta  orbit     beta     phi    eta  orbit    Track_State
                                                                 a       a      a  x [mm]       b       b      b  y [mm]
           Values at End of Element:
 
@@ -71,7 +74,7 @@ Note: "show lat" (like many other commands) has lots of optional parameters to c
     ... etc...
 
 ***
-### **To Show Parameters of a Lattice Element**
+### **To Show the Parameters of a Lattice Element**
 
     Tao> show ele b   ! or: show ele 2
      Element #                2
@@ -106,6 +109,7 @@ Note: "show lat" (like many other commands) has lots of optional parameters to c
       Y:       0.00000000     0.00000000               | Part-Ref [sec]:      0.00000000E+00  PC:     9.9869E+06
       Z:       0.00000000     0.00000000               | (Ref-Part)*Vel [m]:  0.00000000E+00  Beta:    0.998694
 
+Note: By default, only non-zero attributes are shown. Use the **-all** option to see all the attributes.
 
 
 

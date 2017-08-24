@@ -7,9 +7,10 @@ Example:
     d: drift, l = 1.2   ! 1.2 m drift
 
 Notes:
-* List of element types with their associated parameters are in the Bmad manual
-* Generally case insensitive (file names are an exception)
+* List of element types with their associated parameters are in the Bmad manual.
+* Syntax is generally case insensitive (file names are an exception).
 
+***
 ### **Quadrupole Elements**
 
 Example: 
@@ -25,8 +26,9 @@ Roughly, the angular deflection an on-energy particle with offset x from the cen
 
 Notes:
 * If k1 is specified, Bmad will compute b1_gradient and vice versa.
-* To tilt a quadrupole use the tilt parameter.
+* To tilt a quadrupole use the **tilt** parameter.
 
+***
 ### **Bend Elements**
 
  <img src="https://github.com/ChristopherMayes/bmad-school/wiki/lattice_elements/bend.gif" width="400"></img>
