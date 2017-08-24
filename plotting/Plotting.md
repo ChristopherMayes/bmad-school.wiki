@@ -60,6 +60,8 @@ The Plot Window is divided up into regions:
 
 <img src="https://github.com/ChristopherMayes/bmad-school/wiki/plotting/plot-page.gif" width = "400">
 
+Tao defines a default set of plotting regions and more can be defined using an initialization file.
+
 ***
 ### **Place a Template Plot on the Plot Window**
 
