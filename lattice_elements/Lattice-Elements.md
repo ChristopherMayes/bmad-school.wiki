@@ -33,6 +33,8 @@ Notes:
 
  <img src="https://github.com/ChristopherMayes/bmad-school/wiki/lattice_elements/bend.gif" width="600"></img>
 
+**rbends** are "rectangular" shaped bending magnets and **sbends** are "sector" shaped bending magnets.
+
 Main Bend parameters are:
 
 |            |                                  |

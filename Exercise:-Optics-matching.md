@@ -10,3 +10,4 @@ Let's start with a 10 MeV beam:
     parameter[geometry] = open
     parameter[e_tot] = 10e6
 
+<img src="https://github.com/ChristopherMayes/bmad-school/wiki/example1/quad_layout.png" width="400"></img>
