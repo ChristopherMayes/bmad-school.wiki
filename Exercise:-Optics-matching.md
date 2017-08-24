@@ -23,11 +23,11 @@ and write tao.init and lattice files to do the following
 ***
 3) Optimize these quads to satisfy the following conditions at the end of your lattice:
 
-    beta.a  = 12.5
-    alpha.a = -1
-    beta.b  = 12.5
-    alpha.b = -1
-    eta.x   =  0
+    beta.a  = 12.5,
+    alpha.a = -1,
+    beta.b  = 12.5,
+    alpha.b = -1,
+    eta.x   =  0,
     etap.x  =  0
  
 Try doing this with two different optimizers:
