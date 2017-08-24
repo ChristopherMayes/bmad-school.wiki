@@ -35,13 +35,17 @@ Notes:
 
 Main Bend parameters are:
 
-|            |                             |
-|   -----    | ----                        |
-| **angle**  | Bending angle &alpha;.      |
-| **rho**    | Bending radius.             |
-| **g**      | Bending strength = 1 / rho. |
+|            |                                  |
+|   -----    | ----                             |
+| **angle**  | Bending angle &alpha; (radians). |
+| **rho**    | Bending radius (m).              |
+| **g**      | Bending strength = 1 / rho.      |
 | **l**      | length of element. Note: For an **rbend**, **l**  is the chord length!  |
-| **e1/e2**  | Face rotation angles        |
+| **e1/e2**  | Face rotation angles (radians).  |
+
+Example:
+
+    b: sbend, l = 3.2, angle = 10*deg, e1 = b[angle]/2, e2 = b[angle]/2
 
 Notes:
 * **angle**, **rho**, **g** and **l** are not all independent. You must specify two and only two (and not **rho** and **g** together) and Bmad will compute the other two.
