@@ -49,7 +49,7 @@ To easily reset the lattice:
 
 Now repeat the optimization from step 3). Once you have a nice solution, you can get the values in a Bmad lattice format with:
 
-    Tao> show var -bmad -good
+    show var -bmad -good
 
 This will print to the screen, as in :
     
@@ -63,7 +63,7 @@ This will print to the screen, as in :
 
  To save directly to a file, add the write option:
 
-    Tao> show -write solution.bmad var -bmad -good
+    show -write solution.bmad var -bmad -good
 
-  
-
+ ***
+5) Add an overlay to the bends to simultaneously control all of their bending and edge angles with one number. Add a Tao variable to control the angle of this overlay using the the keys. 
