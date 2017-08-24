@@ -13,12 +13,12 @@ and write tao.init and lattice files to do the following
 
 ***
 1) Make a 5 m long section, and place 20 cm long quads similar to
-<img src="https://github.com/ChristopherMayes/bmad-school/wiki/example1/quad_layout.png" width="400"></img>
+<img src="https://github.com/ChristopherMayes/bmad-school/wiki/example1/quad_layout.png" width="600"></img>
 
 ***
 2) Make tao variables to control K1 for all of these quads. Have these variables bound to the keyboard. Use the keys to manipulate the quad strengths, so that the beta function plot looks something like:
 
-<img src="https://github.com/ChristopherMayes/bmad-school/wiki/example1/key_bounds.png" width="400"></img>
+<img src="https://github.com/ChristopherMayes/bmad-school/wiki/example1/key_bounds.png" width="600"></img>
 
 ***
 3) Optimize these quads to satisfy the following conditions at the end of your lattice:
@@ -45,7 +45,7 @@ To easily reset the lattice:
 ***
 4) Remove the quads, and add bends to the layout in the form of a chicane
 
-<img src="https://github.com/ChristopherMayes/bmad-school/wiki/example1/chicane_layout.png" width="400"></img>
+<img src="https://github.com/ChristopherMayes/bmad-school/wiki/example1/chicane_layout.png" width="600"></img>
 
 
    
