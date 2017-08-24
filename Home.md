@@ -13,6 +13,6 @@
 * [Superposition](Superposition)
 * [Multipass](Multipass)
 
-### **Exercises
+### **Exercises**
 * Optics matching (Exercise:-Optics-matching)
 
