@@ -7,9 +7,11 @@
 * [Introduction to Bmad & Tao Example](Simple-Bmad-lattice)
 * [Lattice Elements](Lattice-Elements)
 * [Plotting in Tao](Plotting)
-* [Model, Design & Base Lattices](Model-Design-and-Base-Lattices)
+* [Model, Design & Base Lattices in Tao](Model-Design-and-Base-Lattices-in-Tao)
 * [Control Elements: Overlays & Groups](Overlays-and-Groups)
-* [Coordinates](Coordinates)
+* [Phase Space Coordinates](Phase-Space-Coordinates)
+* [Global Coordinates & Patch Elements](Global-Coordinate-and-Patch-Elements)
+* [Data & Variables in Tao](Data-and-Variables-in-Tao)
 * [Superposition](Superposition)
 * [Multipass](Multipass)
 
