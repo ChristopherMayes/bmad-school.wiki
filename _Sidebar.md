@@ -3,3 +3,4 @@
 1. [[Lattice Elements|Lattice-Elements]]
 1. [[Plotting in Tao|Plotting]]
 1. [[Model, Design & Base Lattices in Tao|Model-Design-and-Base-Lattices-in-Tao]]
+1. [[Control Elements|Control-Elements]]

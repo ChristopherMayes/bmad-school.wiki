@@ -61,7 +61,7 @@ Notes:
 * A given element parameter may only be controlled by a set of group elements or a set of overlay elements but
 may not be controlled by both group and overlay elements. 
 
-**
+***
 ### **Examining Controls**
 
     Tao> show ele 4
@@ -85,24 +85,24 @@ may not be controlled by both group and overlay elements.
 
 And
 
-Tao> show ele q
- Element #                1
- Element Name: Q
+    Tao> show ele q
+     Element #                1
+     Element Name: Q
+    
+        		... etc...
+    
+    Slave_status: Minor_Slave
+    Controller Lord(s):
+       Index   Name                            Attribute           Lord_Type           Expression
+           4   OV1                             K1                  Overlay             a+b^2
+           5   OV2                             K1                  Overlay             0.7*K1
+           5   OV2                             X_OFFSET            Overlay             0.1*k1
+    
+    Lord_status:  Not_a_Lord
+    
+        		... etc...
 
-    		... etc...
-
-Slave_status: Minor_Slave
-Controller Lord(s):
-   Index   Name                            Attribute           Lord_Type           Expression
-       4   OV1                             K1                  Overlay             a+b^2
-       5   OV2                             K1                  Overlay             0.7*K1
-       5   OV2                             X_OFFSET            Overlay             0.1*k1
-
-Lord_status:  Not_a_Lord
-
-    		... etc...
-
-**
+***
 ### **Overlay Control**
 
 When a element parameter is controlled by one or more overlays, the value of the element parameter is the sum of the values
@@ -123,14 +123,14 @@ for each overlay.
 
 The value of a parameter that is controlled by overlays may not be directly changed:
 
-  Tao> set ele q k1 = 0.02
-  [ERROR | 2017-AUG-26 13:29:26] attribute_free:
-      THE ATTRIBUTE: K1
-      OF THE ELEMENT: Q
-      IS NOT FREE TO VARY SINCE:
-      IT IS CONTROLLED BY THE OVERLAY: OV1
+    Tao> set ele q k1 = 0.02
+    [ERROR | 2017-AUG-26 13:29:26] attribute_free:
+        THE ATTRIBUTE: K1
+        OF THE ELEMENT: Q
+        IS NOT FREE TO VARY SINCE:
+        IT IS CONTROLLED BY THE OVERLAY: OV1
 
-**
+***
 ### **Group Control**
 
 * Unlike overlay control, a parameter that is controlled by one or more group elements is free to vary.
