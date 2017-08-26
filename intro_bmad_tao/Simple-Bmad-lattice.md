@@ -22,7 +22,10 @@ A plot window should be created looking like:
 
 <img src="https://github.com/ChristopherMayes/bmad-school/wiki/intro_bmad_tao/init.gif" width="400"></img>
 
-Note: Use the **-no_plot** option when starting Tao to avoid creating a plot window.
+Notes: 
+* Use the **-no_plot** option when starting Tao to avoid creating a plot window.
+* Bmad lattice file syntax is generally case insensitive (file names are an exception).
+* Tao commands are case sensitive.
 
 ***
 ### **To get a list of Tao commands**
@@ -57,6 +60,10 @@ Note: Use the **-no_plot** option when starting Tao to avoid creating a plot win
      Index  name      key                       s       l    beta     phi    eta  orbit     beta     phi    eta  orbit    Track_State
                                                                 a       a      a  x [mm]       b       b      b  y [mm]
           Values at End of Element:
+
+
+Bmad adds two extra elements to the lattice. A zero length beginning element called **BEGINNING** and a zero length marker
+element at the end called **END**.
 
 Note: "show lat" (like many other commands) has lots of optional parameters to customize the table of information printed.
 
@@ -111,5 +118,25 @@ Note: "show lat" (like many other commands) has lots of optional parameters to c
 
 Note: By default, only non-zero attributes are shown. Use the **-all** option to see all the attributes.
 
+***
+### **To Show a List of Elements Using Wild Cards**
 
+Show all elements whose name begins with "Q":
 
+    Tao> show ele q*
+             1  Q                                                1.000
+    Number of Matches: 1
+
+Show all sbend elements:
+
+    Tao> show ele sbend::*
+             2  B                                                2.000
+    Number of Matches: 1
+
+General syntax:
+
+		show ele <element_type>::<name_with_wild_card_characters>
+
+Wild card characters are
+* "*" -- Matches to any number of characters.
+* "%" -- Matches to any single character.

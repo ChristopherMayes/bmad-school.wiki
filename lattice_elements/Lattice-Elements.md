@@ -4,7 +4,8 @@
 
 Example:
 
-    d: drift, l = 1.2   ! 1.2 m drift
+    d: drift, l = 1.2   ! 1.2 m drift space
+		m: marker           ! Marker elements have length
 
 Notes:
 * List of element types with their associated parameters are in the Bmad manual.

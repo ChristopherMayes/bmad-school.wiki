@@ -8,7 +8,7 @@
 * [Lattice Elements](Lattice-Elements)
 * [Plotting in Tao](Plotting)
 * [Model, Design & Base Lattices in Tao](Model-Design-and-Base-Lattices-in-Tao)
-* [Control Elements: Overlays & Groups](Overlays-and-Groups)
+* [Control Elements: Overlays & Groups](Control-Elements)
 * [Phase Space Coordinates](Phase-Space-Coordinates)
 * [Global Coordinates & Patch Elements](Global-Coordinate-and-Patch-Elements)
 * [Data & Variables in Tao](Data-and-Variables-in-Tao)
