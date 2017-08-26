@@ -68,9 +68,7 @@ may not be controlled by both group and overlay elements.
      Element #                4
      Element Name: OV1
      Key: Overlay
-
-		... etc...
-
+		... ... ... etc...
     Slave_status: Free
     Lord_status:  Overlay_Lord
     Control Variables:
@@ -80,8 +78,7 @@ may not be controlled by both group and overlay elements.
        Index   Ele_Name    Attribute         Attrib_Value  Expression_Val    Expression
            1   Q           K1                  0.0000E+00      0.0000E+00    a+b^2
            2   B           G                   0.0000E+00      0.0000E+00    0.1*a+tan(b)
-
-		... etc...
+		... ... ... etc...
 
 And
 
