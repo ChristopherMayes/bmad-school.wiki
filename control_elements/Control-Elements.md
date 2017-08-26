@@ -68,7 +68,7 @@ may not be controlled by both group and overlay elements.
      Element #                4
      Element Name: OV1
      Key: Overlay
-		... ... ... etc...
+    ... ... ... etc...
     Slave_status: Free
     Lord_status:  Overlay_Lord
     Control Variables:
@@ -78,7 +78,7 @@ may not be controlled by both group and overlay elements.
        Index   Ele_Name    Attribute         Attrib_Value  Expression_Val    Expression
            1   Q           K1                  0.0000E+00      0.0000E+00    a+b^2
            2   B           G                   0.0000E+00      0.0000E+00    0.1*a+tan(b)
-		... ... ... etc...
+    ... ... ... etc...
 
 And
 
@@ -86,7 +86,7 @@ And
      Element #                1
      Element Name: Q
     
-        		... etc...
+            ... etc...
     
     Slave_status: Minor_Slave
     Controller Lord(s):
@@ -97,7 +97,7 @@ And
     
     Lord_status:  Not_a_Lord
     
-        		... etc...
+            ... etc...
 
 ***
 ### **Overlay Control**
@@ -111,12 +111,12 @@ for each overlay.
     Tao> show ele q
      Element #                1
      Element Name: Q
-  	... etc...
+    ... etc...
 
      Attribute values [Only non-zero/non-default values shown]:
         1   L                            =  1.0000000E+00 m
         4   K1                           =  2.7000000E-02 1/m^2
-  	... etc...
+    ... etc...
 
 The value of a parameter that is controlled by overlays may not be directly changed:
 
@@ -133,7 +133,7 @@ The value of a parameter that is controlled by overlays may not be directly chan
 * Unlike overlay control, a parameter that is controlled by one or more group elements is free to vary.
 * When a group element is varied, a change in the value for parameters it controls is computed.
 
-		Tao> set ele gr1 k = 0.01
+    Tao> set ele gr1 k = 0.01
 
     Tao> show ele gr1
      Element #                6
@@ -151,7 +151,7 @@ The value of a parameter that is controlled by overlays may not be directly chan
            2   B           K1                  4.0000E-02      4.0000E-02    0.4*sqrt(k)
 
     Tao> set ele b k1 = 0.02
-		Tao> set ele gr1 k = 0.04
+    Tao> set ele gr1 k = 0.04
 
     Tao> show ele gr1
     ... etc...
