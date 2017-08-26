@@ -133,6 +133,8 @@ The value of a parameter that is controlled by overlays may not be directly chan
 * Unlike overlay control, a parameter that is controlled by one or more group elements is free to vary.
 * When a group element is varied, a change in the value for parameters it controls is computed.
 
+Example:
+
     Tao> set ele gr1 k = 0.01
 
     Tao> show ele gr1
@@ -170,7 +172,7 @@ sextupole strengths by a delta.
 
     raw_xqune_1 : group ={SEX_08W:-.6415E-03*k2, SEX_08E:-.6847E-03*k2,...}, var = {k2}
 
-**
+***
 ### **Girder Controller**
 
 A third type of controller is the **girder** element which can be used to simulate support structures. 
