@@ -24,7 +24,7 @@ Notes:
 the particle is with respect to the reference particle.
 
 
-<img src="https://github.com/ChristopherMayes/bmad-school/wiki/phase_space_coords/CoordinateSystem1.gif" width="400"></img>
+<img src="https://github.com/ChristopherMayes/bmad-school/wiki/phase_space_coords/CoordinateSystem1.png" width="400"></img>
 
 
 ***
