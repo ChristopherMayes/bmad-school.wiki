@@ -5,7 +5,7 @@ the particle's position is in the x-y plane with z = 0. The particle's motion ca
     (x(s), y(s), Px(s), Py(s), Pz(s), t(s))
 where P is the momentum
 
-<img src="https://github.com/ChristopherMayes/bmad-school/wiki/coordinates/local-coords.gif" width="400"></img>
+<img src="https://github.com/ChristopherMayes/bmad-school/wiki/phase_space_coords/local-coords.gif" width="400"></img>
 
 
 For tracking purposes, canonical phase space coordinates are used:
@@ -24,7 +24,7 @@ Notes:
 the particle is with respect to the reference particle.
 
 
-<img src="https://github.com/ChristopherMayes/bmad-school/wiki/coordinates/CoordinateSystem1.gif" width="400"></img>
+<img src="https://github.com/ChristopherMayes/bmad-school/wiki/phase_space_coords/CoordinateSystem1.gif" width="400"></img>
 
 
 ***
