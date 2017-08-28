@@ -2,17 +2,17 @@
 
 The following is a very simple Bmad lattice:
 
-    beginning[beta_a] = 10.   ! m
-    beginning[beta_b] = 10.   ! m
+    beginning[beta_a] = 10.   ! m  a-mode beta function
+    beginning[beta_b] = 10.   ! m  b-mode beta function
     beginning[e_tot] = 10e6   ! eV
     parameter[geometry] = open  ! or closed
 
     d: drift, L = 0.5
-    b: sbend, L = 0.5, g = 1, e1 = 0.01, e2 = 0.02
+    b: sbend, L = 0.5, g = 1    ! g = 1 / bending_radius
     q: quadrupole, L = 0.6, k1 = 0.23
 
-    lat: line = (d, b, q)
-    use, lat
+    lat: line = (d, b, q)   ! List of lattice elements
+    use, lat                ! Line used to construct the lattice
 
 Using the above as content, create a file 'lat.bmad' and run tao on the command line:
 
@@ -26,6 +26,8 @@ Notes:
 * Use the **-no_plot** option when starting Tao to avoid creating a plot window.
 * Bmad lattice file syntax is generally case insensitive (file names are an exception).
 * Tao commands are case sensitive.
+* Multiple **line**s may be specified. And lines may contain sublines.
+* The **line** used to construct the lattice is determined by the **use** statement.
 
 ***
 ### **To get a list of Tao commands**
@@ -96,8 +98,8 @@ Note: "show lat" (like many other commands) has lots of optional parameters to c
         6   G                            =  1.0000000E+00 1/m
         8   RHO                          =  1.0000000E+00 m
        13   SPIN_FRINGE_ON               =  T (1)
-       19   E1                           =  1.0000000E-02 rad
-       20   E2                           =  2.0000000E-02 rad
+       19   E1                           =  0.0000000E+00 rad
+       20   E2                           =  0.0000000E+00 rad
        29   L_SAGITTA                    =  3.1087578E-02 m
 			 ... etc...
     
