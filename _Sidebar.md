@@ -4,8 +4,8 @@
 1. [[Plotting in Tao|Plotting]]
 1. [[Model, Design & Base Lattices in Tao|Model-Design-and-Base-Lattices-in-Tao]]
 1. [[Control Elements|Control-Elements]]
-1. [Coordinates & Patch Elements](Coordinates-and-Patch-Elements)
-1. [Phase Space Coordinates](Phase-Space-Coordinates)
+1. [Machine Coordinates & Patch Elements](Machine-Coordinates-and-Patch-Elements)
+1. [Particle-Phase Space Coordinates](Particle-Phase-Space-Coordinates)
 1. [Data & Variables in Tao](Data-and-Variables-in-Tao)
 1. [Superposition](Superposition)
 1. [Multipass](Multipass)
