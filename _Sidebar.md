@@ -7,5 +7,5 @@
 1. [Machine Coordinates & Patch Elements](Machine-Coordinates-and-Patch-Elements)
 1. [Particle-Phase Space Coordinates](Particle-Phase-Space-Coordinates)
 1. [Data & Variables in Tao](Data-and-Variables-in-Tao)
-1. [Superposition](Superposition)
+1. [Superposition](Superposition-of-Lattice-Elements)
 1. [Multipass](Multipass)

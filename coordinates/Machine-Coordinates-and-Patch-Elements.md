@@ -11,14 +11,13 @@ system describes the nominal position of the lattice elements.
 * The **element body** coordinates are the coordinates attached to the physical element. Without any "misalignments",
 the **element** coordinates corresponed to the **laboratory** coordinates.
 
-Note: Misalignments are not covered here.
 
 ***
 ### **Construction of the Local Coordinate System**
 
 The element body coordinates has an **entrance** coordinate frame, and an **exit** coordinate frame. There are
 three types of elements:
-* With **straight** (**drift** and **quadrupole**, etc.) elements the **entrance* and **exit** coordinates are co-linear.
+* With **straight** (**drift** and **quadrupole**, etc.) elements the **entrance** and **exit** coordinates are co-linear.
 * With **bend** (**sbend** and **rbend**) elements the entrance and exit coordinates lie on a circle. The default axis
 of rotation of the transformation from entrance to exit coordinates is the **-y** axis. 
 * With **patch** elements the exit coordinates can be arbitrarily positioned with respect to the entrance coordinates
@@ -58,9 +57,9 @@ the reference orbit.
 The any given **s** position, the **local** coordinate system is described with respect to the **global** coordinate system
 by 6 parameters:
 * (**X**, **Y**, **Z**) position
-* **\theta;** azimuth angle in the (X, Z) plane.
-* **\phi;** elevation angle
-* **\psi;** roll angle.
+* **&theta;** azimuth angle in the (X, Z) plane.
+* **&phi;** elevation angle
+* **&psi;** roll angle.
 
 <img src="https://github.com/ChristopherMayes/bmad-school/wiki/coordinates/global-coords.gif" width="500"></img>
 

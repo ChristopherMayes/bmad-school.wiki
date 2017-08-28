@@ -12,7 +12,7 @@
 * [Machine Coordinates & Patch Elements](Machine-Coordinates-and-Patch-Elements)
 * [Particle Phase Space Coordinates](Particle-Phase-Space-Coordinates)
 * [Data & Variables in Tao](Data-and-Variables-in-Tao)
-* [Superposition](Superposition)
+* [Superposition](Superposition-of-Lattice-Elements)
 * [Multipass](Multipass)
 
 ### **Exercises**
