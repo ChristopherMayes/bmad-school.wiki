@@ -26,6 +26,7 @@ Roughly, the angular deflection an on-energy particle with offset x from the cen
     delta x' = k1 * l
 
 Notes:
+* Positive k1 gives focusing in the horizontal plane and defocusing in the vertical plane.
 * If k1 is specified, Bmad will compute b1_gradient and vice versa.
 * To tilt a quadrupole use the **tilt** parameter.
 
@@ -48,7 +49,7 @@ Main Bend parameters are:
 
 Example:
 
-    b: sbend, l = 3.2, angle = 10*deg, e1 = b[angle]/2, e2 = b[angle]/2
+    b: sbend, l = 3.2, angle = 90*deg, e1 = b[angle]/2, e2 = b[angle]/2
 
 Notes:
 * **angle**, **rho**, **g** and **l** are not all independent. You must specify two and only two (and not **rho** and **g** together) and Bmad will compute the other two.
