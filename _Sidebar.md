@@ -6,6 +6,8 @@
 1. [[Control Elements|Control-Elements]]
 1. [Machine Coordinates & Patch Elements](Machine-Coordinates-and-Patch-Elements)
 1. [Particle-Phase Space Coordinates](Particle-Phase-Space-Coordinates)
-1. [Data & Variables in Tao](Data-and-Variables-in-Tao)
 1. [Superposition](Superposition-of-Lattice-Elements)
 1. [Multipass](Multipass)
+1. [Forking Lines](Forking-Lines)
+1. [Tracking Methods](Tracking-Methods)
+1. [Data & Variables in Tao](Data-and-Variables-in-Tao)
