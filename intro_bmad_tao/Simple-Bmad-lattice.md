@@ -50,6 +50,48 @@ Notes:
       flatten                           spawn
     ... etc...
 
+For instance:
+
+`Tao> help set`
+`The "set" command is used to set values for data,`
+`variables, etc. Format:`
+  `set beam_init {n@}<component> = <value>`
+  `set beam_start {n@}<coordinate> = <value>`
+  `set bmad_com <component> = <value>`
+  `set csr_param <component> = <value>`
+  `set curve <curve> <component> = <value>`
+  `set data <data_name>|<component> = <value>`
+  `set default <parameter> = <value>`
+  `set element <element_list> <attribute> = <value>`
+  `set floor_plan <component> = <value>`
+  `set geodesic_lm <component> = <value>`
+  `set global <component> = <value>`
+  `set graph <graph> <component> = <value>`
+  `set key <key> = <command>`
+  `set lat_layout <component> = <value>`
+  `set lattice {n@}<destination_lat> = <source_lat>`
+  `set opti_de_param <component> = <value>`
+  `set plot <plot> <parameter> = <value>`
+  `set plot_page <parameter> = <value1> {<value2>}`
+  `set ran_state = <random_number_generator_state>`
+  `set universe <what_universe> <on/off>`
+  `set universe <what_universe> recalculate`
+  `set universe <what_universe> mat6_recalc <on/off>`
+  `set universe <what_universe> track_recalc <on/off>`
+  `set variable <var_name>|<component> = <value>`
+  `set wave <component> = <value>`
+
+`Also see the "change" command . The "change" command is specialized`
+`for varying real parameters while the "set" command is more general.`
+
+`... etc...`
+
+`Use the command:`
+  `help set <what>`
+`to obtain more information on a particular set subtopic. Example:`
+  `help set plot`
+
+
 ***
 ### **To show a list of elements in the lattice**
 
