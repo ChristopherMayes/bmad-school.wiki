@@ -12,7 +12,9 @@ where P is the momentum
 
 For tracking purposes, canonical phase space coordinates are used:
 
-    (x, px, y, py, z, pz)
+    (x, px, y, py, z, pz)   
+
+[Note convention: Upper case **P** = Unnormalized momentum. Lower case **p** = phase space momentum]
 
 where
 
@@ -28,12 +30,12 @@ where
 * **&beta;** is the velocity of the particle, 
 * **t_ref(s)** is the time the reference particle reaches the point **s**.
 
+<img src="https://github.com/ChristopherMayes/bmad-school/wiki/phase_space_coords/CoordinateSystem1.png" width="400"></img>
+
 Notes:
 * For a bunch of particles at a given **s** position, in general the particles will have differing **t**.
 * If the reference particle has the same &beta; value as a particle, canonical **z** will be the longitudinal distance 
 the particle is with respect to the reference particle.
-
-<img src="https://github.com/ChristopherMayes/bmad-school/wiki/phase_space_coords/CoordinateSystem1.png" width="400"></img>
 
 ***
 ###Example###
