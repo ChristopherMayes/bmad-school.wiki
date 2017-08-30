@@ -22,6 +22,8 @@ Example:
     use, lat                ! Line used to construct the lattice
 
 
+Running Tao:
+
     Tao> place r11 floor
 
 <img src="https://github.com/ChristopherMayes/bmad-school/wiki/forking_lines/fork-example.gif" width="400"></img>

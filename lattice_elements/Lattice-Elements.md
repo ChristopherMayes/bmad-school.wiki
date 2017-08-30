@@ -91,6 +91,7 @@ Notes:
 ***
 ### **More Info**
 
-Bmad has many element types to choose from.
+Bmad has many element types to choose from:
 
 <img src="https://github.com/ChristopherMayes/bmad-school/wiki/lattice_elements/manual.png" width="600"></img>
+
