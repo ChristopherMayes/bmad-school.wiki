@@ -126,38 +126,38 @@ A more complicated example involving superposition of an element with finite len
 
 Gives:
 
-  Tao> show lat
-        Values at End of Element:
-   Index  name      key                       s       l    beta     phi    eta  orbit     beta     phi    eta  orbit    Track_State
-                                                              a       a      a  x [mm]       b       b      b  y [mm]
-       0  BEGINNING Beginning_Ele         0.000     ---   10.00   0.000   0.00   0.000   10.00   0.000   0.00   0.000   Alive
-       1  Q#1       Quadrupole            2.000   2.000   10.40   0.197   0.00   0.000   10.40   0.197   0.00   0.000   Alive
-       2  Q\S       Sol_Quad              4.000   2.000   11.60   0.381   0.00   0.000   11.60   0.381   0.00   0.000   Alive
-       3  S#1       Solenoid              7.000   3.000   14.90   0.611   0.00   0.000   14.90   0.611   0.00   0.000   Alive
-       4  M         Marker                7.000   0.000   14.90   0.611   0.00   0.000   14.90   0.611   0.00   0.000   Alive
-       5  S#2       Solenoid             10.000   3.000   20.00   0.785   0.00   0.000   20.00   0.785   0.00   0.000   Alive
-       6  D#1       Drift                16.000   6.000   35.60   1.012   0.00   0.000   35.60   1.012   0.00   0.000   Alive
-       7  END       Marker               16.000   0.000   35.60   1.012   0.00   0.000   35.60   1.012   0.00   0.000   Alive
-  Lord Elements:
-       8  Q         Quadrupole            4.000   4.000   11.60   0.381   0.00   0.000   11.60   0.381   0.00   0.000   Alive
-       9  S         Solenoid             10.000   8.000   20.00   0.785   0.00   0.000   20.00   0.785   0.00   0.000   Alive
-   Index  name      key                       s       l    beta     phi    eta  orbit     beta     phi    eta  orbit    Track_State
-                                                              a       a      a  x [mm]       b       b      b  y [mm]
-        Values at End of Element:
+    Tao> show lat
+          Values at End of Element:
+     Index  name      key                       s       l    beta     phi    eta  orbit     beta     phi    eta  orbit    Track_State
+                                                                a       a      a  x [mm]       b       b      b  y [mm]
+         0  BEGINNING Beginning_Ele         0.000     ---   10.00   0.000   0.00   0.000   10.00   0.000   0.00   0.000   Alive
+         1  Q#1       Quadrupole            2.000   2.000   10.40   0.197   0.00   0.000   10.40   0.197   0.00   0.000   Alive
+         2  Q\S       Sol_Quad              4.000   2.000   11.60   0.381   0.00   0.000   11.60   0.381   0.00   0.000   Alive
+         3  S#1       Solenoid              7.000   3.000   14.90   0.611   0.00   0.000   14.90   0.611   0.00   0.000   Alive
+         4  M         Marker                7.000   0.000   14.90   0.611   0.00   0.000   14.90   0.611   0.00   0.000   Alive
+         5  S#2       Solenoid             10.000   3.000   20.00   0.785   0.00   0.000   20.00   0.785   0.00   0.000   Alive
+         6  D#1       Drift                16.000   6.000   35.60   1.012   0.00   0.000   35.60   1.012   0.00   0.000   Alive
+         7  END       Marker               16.000   0.000   35.60   1.012   0.00   0.000   35.60   1.012   0.00   0.000   Alive
+    Lord Elements:
+         8  Q         Quadrupole            4.000   4.000   11.60   0.381   0.00   0.000   11.60   0.381   0.00   0.000   Alive
+         9  S         Solenoid             10.000   8.000   20.00   0.785   0.00   0.000   20.00   0.785   0.00   0.000   Alive
+     Index  name      key                       s       l    beta     phi    eta  orbit     beta     phi    eta  orbit    Track_State
+                                                                a       a      a  x [mm]       b       b      b  y [mm]
+          Values at End of Element:
 
 The **Q\S** super_slave element has both **Q** and **S** elements as super_lords
 
-  Tao> show ele q\s
-   Element #                2
-   Element Name: Q\S
-  ... etc...
+    Tao> show ele q\s
+     Element #                2
+     Element Name: Q\S
+    ... etc...
 
-  Slave_status: Super_Slave
-  Associated Super_Lord(s):
-     Index   Name                             Type
-         8   Q                                Quadrupole
-         9   S                                Solenoid
-  Lord_status:  Not_a_Lord
+    Slave_status: Super_Slave
+    Associated Super_Lord(s):
+       Index   Name                             Type
+           8   Q                                Quadrupole
+           9   S                                Solenoid
+    Lord_status:  Not_a_Lord
 
 Notes:
 * This superposition works since Bmad has a **sol_quad** element which is a combination solenoid/quadrupole. It is not possible
