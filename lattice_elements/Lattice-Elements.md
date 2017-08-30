@@ -88,3 +88,9 @@ Notes:
 * When an **rbend** is converted to an **sbend**, **l** -> **l_chord**.
 
 
+***
+### **More Info**
+
+Bmad has many element types to choose from.
+
+<img src="https://github.com/ChristopherMayes/bmad-school/wiki/lattice_elements/manual.png" width="600"></img>
