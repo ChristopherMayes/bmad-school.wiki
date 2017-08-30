@@ -26,6 +26,7 @@ A plot window should be created looking like:
 
 Notes: 
 * Use the **-no_plot** option when starting Tao to avoid creating a plot window.
+* Use the **-geometry** option to get a smaller plot window. Example: **-geom 400x500**
 * Bmad lattice file syntax is generally case insensitive (file names are an exception).
 * Tao commands are case sensitive.
 * Multiple **line**s may be specified. And lines may contain sublines.
