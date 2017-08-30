@@ -16,11 +16,42 @@ Notes:
 
 Example: 
 
-    parameter[p0c] = 1e9  ! Set reference momentum * c_light in eV.
+    beginning[beta_a] = 10.     ! m  a-mode beta function
+    beginning[beta_b] = 10.     ! m  b-mode beta function
+    parameter[p0c] = 1e6        ! Set reference momentum * c_light in eV.
+    parameter[geometry] = open  ! or closed
+
     q1: quad, l = 0.6, k1 = 0.14
-    q2: quad, l = 0.6, b1_gradient = parameter[p0c] * 0.14 / c_light
+    q2: quad, l = 0.6, b1_gradient = parameter[p0c] * q1[k1] / c_light
+
+    lat: line =	(q1, q2)
+    use, lat
 
 Can either set the quadrupole field gradient (via b1_gradient) or the normalized gradiant (via k1).
+
+
+    Tao> show ele 2
+     Element #                2
+     Element Name: Q2
+     Key: Quadrupole
+     S_start, S:    0.600000,    1.200000
+     Ref_time:  4.495094E-09
+    
+     Attribute values [Only non-zero/non-default values shown]:
+        1   L                            =  6.0000000E-01 m
+        4   K1                           =  1.4000000E-01 1/m^2
+       13   SPIN_FRINGE_ON               =  T (1)
+       31   L_HARD_EDGE                  =  6.0000000E-01 m
+       45   B1_GRADIENT                  =  4.6698973E-04 T/m
+       47   PTC_CANONICAL_COORDS         =  1.0000000E+00
+       50   DELTA_REF_TIME               =  2.2475468E-09 sec
+       53   P0C                          =  1.0000000E+06 eV            BETA            =  0.890475155
+       54   E_TOT                        =  1.1229960E+06 eV            GAMMA           =  2.1976483E+00
+    ... etc...
+             FIELD_MASTER                 =  T
+
+
+
 Roughly, the angular deflection an on-energy particle with offset x from the centerline feels going through the quad is
 
     delta x' = k1 * l
@@ -39,7 +70,7 @@ Notes:
 
 Main Bend parameters are:
 
-|            |                                  |
+|            |                                      |
 |   -----    | ----                             |
 | **angle**  | Bending angle &alpha; (radians). |
 | **rho**    | Bending radius (m).              |
@@ -55,3 +86,5 @@ Notes:
 * **angle**, **rho**, **g** and **l** are not all independent. You must specify two and only two (and not **rho** and **g** together) and Bmad will compute the other two.
 * Internally, Bmad converts all **rbends** to **sbends**. Never search for **rbends** when running Tao. You will not find any.
 * When an **rbend** is converted to an **sbend**, **l** -> **l_chord**.
+
+

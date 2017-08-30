@@ -13,6 +13,8 @@
 * [Particle Phase Space Coordinates](Particle-Phase-Space-Coordinates)
 * [Superposition](Superposition-of-Lattice-Elements)
 * [Multipass](Multipass)
+* [Forking Lines](Forking-Lines)
+* [Tracking Methods](Tracking-Methods)
 * [Data & Variables in Tao](Data-and-Variables-in-Tao)
 
 ### **Exercises**

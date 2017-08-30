@@ -40,9 +40,9 @@ the particle is with respect to the reference particle.
 
 Example lattice:
 
-    beginning[beta_a] = 10.   ! m  a-mode beta function
-    beginning[beta_b] = 10.   ! m  b-mode beta function
-    beginning[e_tot] = 10e6   ! eV
+    beginning[beta_a] = 10.     ! m  a-mode beta function
+    beginning[beta_b] = 10.     ! m  b-mode beta function
+    beginning[e_tot] = 10e6     ! eV
     parameter[geometry] = open  ! or closed
 
     beam_start[y] = 0.01
@@ -95,3 +95,66 @@ or **show element**
       X:       0.00000000   100.00000000               | Particle [sec]:      0.00000000E+00  E_tot;  8.0059E+06
       Y:      10.00000000     0.00000000               | Part-Ref [sec]:      0.00000000E+00  PC:     7.9895E+06
       Z:       0.00000000  -200.00000000               | (Ref-Part)*Vel [m]:  0.00000000E+00  Beta:    0.997961
+
+***
+### **Lcavity & RFcavity Elements**
+
+**Lcavity** and **RFcavity**  elements are RF cavity elements. The difference is that the reference
+ energy at the exit end of an **lcavity** is shifted from the reference energy at the beginning
+ while **rfcavity** elements do not affect the reference energy. Example:
+
+    beginning[beta_a] = 10.   ! m  a-mode beta function
+    beginning[beta_b] = 10.   ! m  b-mode beta function
+    beginning[p0c] = 1e8   ! eV  
+
+    parameter[geometry] = open      ! or closed
+    parameter[particle] = He+ 
+
+    q1: quad, l = 0.1, k1 = 0.14
+    q2: quad, l = 0.1, b1_gradient = parameter[p0c] * q1[k1] / c_light
+    lc: lcavity, l = 1, voltage = 10e8, rf_frequency = 1e9
+    rf: rfcavity, l = 1, voltage = 10e8, phi0 = 0.25
+
+    lat: line = (q1, q2, lc, q1, q2, rf)
+    use, lat
+
+Notes:
+* For a **lcavity** phi0 = 0 corresponds to peak acceleration.
+* For an **rfcavity** phi0 = 0.25 corresponds to peak acceleration.
+
+    Tao> show ele 3
+     Element #                3
+     Element Name: LC
+     Key: Lcavity
+    ... etc...
+       51   P0C_START                    =  1.0000000E+08 eV            BETA_START      =  0.026811514
+       52   E_TOT_START                  =  3.7297409E+09 eV            DELTA_E         =  1.0000000E+09 eV
+       53   P0C                          =  2.9102374E+09 eV            BETA            =  0.615305883
+       54   E_TOT                        =  4.7297409E+09 eV            GAMMA           =  1.2685712E+00
+    ... etc...    
+    Orbit:  He+   State: Alive
+             Position[mm] Momentum[mrad]        Spin   |
+      X:       0.00000000     0.00000000               | Particle [sec]:      3.42560963E-08  E_tot;  4.7297E+09
+      Y:       0.00000000     0.00000000               | Part-Ref [sec]:      0.00000000E+00  PC:     2.9102E+09
+      Z:      -0.00000000     0.00000000               | (Ref-Part)*Vel [m]:  0.00000000E+00  Beta:    0.615306
+
+
+  Tao> show ele 6
+   Element #                6
+   Element Name: RF
+   Key: RFcavity
+  ... etc...
+     53   P0C                          =  2.9102374E+09 eV            BETA            =  0.615305883
+     54   E_TOT                        =  4.7297409E+09 eV            GAMMA           =  1.2685712E+00
+  ... etc...
+  Orbit:  He+   State: Alive
+           Position[mm] Momentum[mrad]        Spin   |
+    X:       0.00000000     0.00000000               | Particle [sec]:      4.01447790E-08  E_tot;  5.7297E+09
+    Y:       0.00000000     0.00000000               | Part-Ref [sec]:     -6.16649425E-10  PC:     4.3507E+09
+    Z:     140.37425587   494.97867675               | (Ref-Part)*Vel [m]:  1.40374256E-01  Beta:    0.759326
+
+
+Questions:
+* What are the k1 and b1_gradient values for the first q1 and the second q1? Do you understand this?
+* What are the k1 and b1_gradient values for the first q2 and the second q2?
+
