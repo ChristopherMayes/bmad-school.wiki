@@ -122,10 +122,12 @@ Notes:
 * For a **lcavity** phi0 = 0 corresponds to peak acceleration.
 * For an **rfcavity** phi0 = 0.25 corresponds to peak acceleration.
 
+Result:
+
     Tao> show ele 3
-     Element #                3
-     Element Name: LC
-     Key: Lcavity
+    Element #                3
+    Element Name: LC
+    Key: Lcavity
     ... etc...
        51   P0C_START                    =  1.0000000E+08 eV            BETA_START      =  0.026811514
        52   E_TOT_START                  =  3.7297409E+09 eV            DELTA_E         =  1.0000000E+09 eV
@@ -139,19 +141,19 @@ Notes:
       Z:      -0.00000000     0.00000000               | (Ref-Part)*Vel [m]:  0.00000000E+00  Beta:    0.615306
 
 
-  Tao> show ele 6
-   Element #                6
-   Element Name: RF
-   Key: RFcavity
-  ... etc...
-     53   P0C                          =  2.9102374E+09 eV            BETA            =  0.615305883
-     54   E_TOT                        =  4.7297409E+09 eV            GAMMA           =  1.2685712E+00
-  ... etc...
-  Orbit:  He+   State: Alive
-           Position[mm] Momentum[mrad]        Spin   |
-    X:       0.00000000     0.00000000               | Particle [sec]:      4.01447790E-08  E_tot;  5.7297E+09
-    Y:       0.00000000     0.00000000               | Part-Ref [sec]:     -6.16649425E-10  PC:     4.3507E+09
-    Z:     140.37425587   494.97867675               | (Ref-Part)*Vel [m]:  1.40374256E-01  Beta:    0.759326
+    Tao> show ele 6
+    Element #                6
+    Element Name: RF
+    Key: RFcavity
+    ... etc...
+       53   P0C                          =  2.9102374E+09 eV            BETA            =  0.615305883
+       54   E_TOT                        =  4.7297409E+09 eV            GAMMA           =  1.2685712E+00
+    ... etc...
+     Orbit:  He+   State: Alive
+             Position[mm] Momentum[mrad]        Spin   |
+      X:       0.00000000     0.00000000               | Particle [sec]:      4.01447790E-08  E_tot;  5.7297E+09
+      Y:       0.00000000     0.00000000               | Part-Ref [sec]:     -6.16649425E-10  PC:     4.3507E+09
+      Z:     140.37425587   494.97867675               | (Ref-Part)*Vel [m]:  1.40374256E-01  Beta:    0.759326
 
 
 Questions:
