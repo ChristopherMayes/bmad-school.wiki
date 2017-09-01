@@ -1,0 +1,189 @@
+
+beginning[beta_a]  = 10
+beginning[alpha_a]=  0
+beginning[beta_b] = 10
+beginning[alpha_b] = 0
+
+parameter[particle] = electron
+parameter[geometry] = open
+parameter[absolute_time_tracking] = t
+
+parameter[e_tot] = 5e6
+
+!----------
+
+C1.Ben.L = 0.2 
+C1.angle = -25*pi/180
+C1.Ben: SBEND, L = C1.Ben.L
+
+C1.Ben01: C1.Ben, angle = C1.angle   , e1=0, e2 = C1.angle
+C1.Ben02: C1.Ben, angle = -2*C1.angle, e1 = -C1.angle, e2 = -C1.angle, L = 2*C1.Ben.L
+C1.Ben03: C1.Ben, angle = C1.angle   , e1 = C1.angle, e2=0
+
+C1.Pip01: drift, L = 0.5
+C1.Pip02: drift, L = 0.5
+C1.Pip03: drift, L = 0.5
+C1.Pip04: drift, L = 0.5
+
+!--- Quadrupoles
+C1.Qua: Quadrupole, L = 0.1
+
+C1.Qua01: C1.Qua, superimpose, offset = 0.25
+C1.Qua02: C1.Qua, superimpose, ref = c1.ben03, ref_origin = end, offset = 0.2, ele_origin = beginning
+
+!--- Lines
+
+C1_part1: line = (C1.Pip01,	C1.Ben01, C1.Pip02,	C1.Ben02, C1.Pip03)
+C1_part2: line = (C1.Ben03, C1.Pip04)
+
+!===========================
+! HTC
+
+cavity7: lcavity, L = 1.0, rf_frequency = 1.3e9
+IN.HTC.Pip01: PIPE, L = 0.7475
+IN.HTC.Pip02: PIPE, L = 0.8677
+IN.HTC: LINE = (IN.HTC.Pip01, cavity7, IN.HTC.Pip02)
+
+!===========================
+! C2
+
+C2.e_tot = 5e6 ! Design energy 
+
+!--- Bends
+
+C2.Ben.L = 0.2
+C2.angle = -25*pi/180
+C2.Ben: SBEND, L = C2.Ben.L
+
+
+C2.Ben01: C2.Ben, angle = C2.angle   , e1=0, e2 = C2.angle, e_tot = C2.e_tot
+C2.Ben02: C2.Ben, angle = -2*C2.angle, e1 = -C2.angle, e2 = -C2.angle, L = 2*C2.Ben.L, e_tot = C2.e_tot
+C2.Ben03: C2.Ben, angle = C2.angle   , e1 = C2.angle, e2=0, e_tot = C2.e_tot
+
+!--- Pipes
+
+C2.Pip: Pipe
+
+C2.Pip01: C2.Pip, L = 0.5
+C2.Pip02: C2.Pip, L = 0.5
+C2.Pip03: C2.Pip, L = 0.5
+C2.Pip04: C2.Pip, L = 0.5
+
+!--- Quadrupoles
+C2.Qua: Quadrupole, L = 0.1
+
+C2.Qua01: C1.Qua, superimpose, ref = c2.ben01, ref_origin = beginning, offset = -0.2, ele_origin = end
+C2.Qua02: C1.Qua, superimpose, ref = C2.Pip04
+
+!--- Lines
+
+C2_part1: line = (C2.Pip01, C2.Ben01) 
+C2_part2: line = (C2.Pip02, C2.Ben02, C2.Pip03, C2.Ben03, C2.Pip04)
+
+!===========================
+
+L1.Ben01: sbend, L = 0.1, g = 1.05454598003448E+00
+L1.Ben02: sbend, L = 0.5, angle = 90*pi/180
+L1.Ben03: sbend, L = 0.5, angle = 90*pi/180
+L1.Ben04: sbend, L = 0.5, angle = 90*pi/180
+L1.Ben05: sbend, L = 0.5, angle = 90*pi/180
+L1.Ben06: sbend, L = 0.1, g = 1.05454598003448E+00
+
+!--- Pipes
+
+L1.Pip: Pipe
+
+L1.Pip01: L1.Pip, L = 4.44363353641538E-01
+L1.Pip02a: L1.Pip, L = 1.02535836303598E-01
+L1.Pip02b: L1.Pip, L = 1.02535836303598E-01
+L1.Pip03: L1.Pip, L = 1
+L1.Pip04: L1.Pip, L =  5.31651213770431E+00 - 0.1
+L1.Pip05: L1.Pip, L = 1
+L1.Pip06: L1.Pip, L = 0.1 + 0.00267597182172/2
+L1.Pip07: L1.Pip, L = 0.40
+
+!--- Quadrupoles
+
+L1.Qua: Quadrupole, L = 0.1
+
+L1.Qua01: L1.Qua, superimpose, ref = L1.Pip03, ref_origin=beginning, ele_origin=beginning, offset = 0.05
+L1.Qua02: L1.Qua, superimpose, ref = L1.Pip03
+L1.Qua03: L1.Qua, superimpose, ref = L1.Pip03, ref_origin=end, ele_origin=end, offset = -0.05
+
+L1.Qua04: L1.Qua, superimpose, ref = L1.Pip04, ref_origin=beginning, ele_origin=beginning, offset = 0.05
+L1.Qua05: L1.Qua, superimpose, ref = L1.Pip04, ele_origin=beginning, ref_origin=beginning, offset = 2
+L1.Qua06: L1.Qua, superimpose, ref = L1.Pip04, ele_origin=end, ref_origin=end, offset = -2
+L1.Qua07: L1.Qua, superimpose, ref = L1.Pip04, ref_origin=end, ele_origin=end, offset = -0.05
+
+L1.Qua08: L1.Qua, superimpose, ref = L1.Pip05, ref_origin=beginning, ele_origin=beginning, offset = 0.05
+L1.Qua09: L1.Qua, superimpose, ref = L1.Pip05
+L1.Qua10: L1.Qua, superimpose, ref = L1.Pip05, ref_origin=end, ele_origin=end, offset = -0.05
+
+!--- Patch
+L1.patch1: PATCH, x_offset = -34.42941029e-3, x_pitch = asin(-324.87343341e-3)
+L1.patch2: PATCH, flexible = T
+
+!--- Lines
+
+L1_part1: line = (L1.patch1, L1.Pip01, L1.Ben01, L1.Pip02a, L1.Ben02) 
+L1_part2: line = (L1.Pip03, L1.Ben03, L1.Pip02b, L1.Pip04, L1.Ben04) 
+L1_part3: line = (L1.Pip05, L1.Ben05, L1.Pip06, L1.Ben06, L1.Pip07, L1.patch2)
+L1: line = (L1_part1, L1_part2, L1_part3)
+
+
+!==========================
+! Optics
+
+L1.Qua01[K1] =  -1.33600000000000E+01
+L1.Qua02[K1] =   3.28000000000000E+01
+L1.Qua03[K1] =  -1.28000000000000E+01
+
+L1.Qua08[K1] =  -1.33600000000000E+01
+L1.Qua09[K1] =   3.28000000000000E+01
+L1.Qua10[K1] =  -1.28000000000000E+01
+
+C1.QUA01[K1] =   5.00510290754202E+00
+C2.QUA02[K1] =   5.56760666932989E+00
+L1.QUA01[K1] =  -1.65862075473788E+01
+L1.QUA02[K1] =   3.33925533634189E+01
+L1.QUA03[K1] =  -1.29634513126301E+01
+L1.QUA04[K1] =   1.73493651704688E+00
+L1.QUA05[K1] =   2.84343381558927E+00
+L1.QUA06[K1] =   7.01464274891306E+00
+L1.QUA07[K1] =  -3.59816887942465E+00
+L1.QUA08[K1] =  -1.67238965722238E+01
+L1.QUA09[K1] =   2.99862370537795E+01
+L1.QUA10[K1] =  -1.31753482808616E+01
+C1.QUA02[K1] =  -5.79858520518252E+00
+C2.QUA01[K1] =  -3.49716970234230E+00
+
+!===========================
+! Full loop
+
+
+IN.Loop_straight: LINE = (C1_part1, C1_part2, HTCsimple, C2_part1, C2_part2)
+IN.HTC_multi: line[multipass] = (C1_part2, IN.HTC, C2_part1)
+IN.Loop: LINE = (C1_part1, IN.HTC_multi, L1, IN.HTC_multi, C2_part2)
+
+IN.Loop_part1: line = (C1_part1, IN.HTC_multi, L1_part1)
+IN.Loop_part2: line = (L1_part2)
+IN.Loop_part3: line = (L1_part3)
+
+IN.Loop_through_L1: LINE = (C1_part1, IN.HTC_multi, L1)
+IN.Loop_through_HTC: LINE = (C1_part1, IN.HTC_multi)
+
+!---------
+
+cavity7[voltage] = 15e6
+
+cavity7[tracking_method] = symp_lie_ptc
+cavity7[mat6_calc_method] = symp_lie_ptc
+
+lat: line = (in.loop)
+
+use, lat
+
+! energy recovery
+
+expand_lattice
+cavity7\2[phi0_multipass] = 0.5
