@@ -7,15 +7,15 @@ Bmad will ignore Twiss and orbit settings.
 
 Example:
 
-  parameter[p0c] = 1e9
-  parameter[geometry] = closed
+    parameter[p0c] = 1e9
+    parameter[geometry] = closed
 
-  d: drift, l = 2
-  q1: quad, l = 0.5, k1 = 1, superimpose
-  q2: quad, l = 0.5, k1 = -1, superimpose, offset = 1
+    d: drift, l = 2
+    q1: quad, l = 0.5, k1 = 1, superimpose
+    q2: quad, l = 0.5, k1 = -1, superimpose, offset = 1
 
-  lat: line = (d)
-  use, lat
+    lat: line = (d)
+    use, lat
 
 
 Result:
@@ -23,22 +23,22 @@ Result:
  <img src="https://github.com/ChristopherMayes/bmad-school/wiki/geometry_parameter/geometry.gif" width="500"></img>
 
 
-  Tao> show lat
-        Values at End of Element:
-   Index  name      key                       s       l    beta     phi    eta  orbit     beta     phi    eta  orbit    Track_State
-                                                              a       a      a  x [mm]       b       b      b  y [mm]
-       0  BEGINNING Beginning_Ele         0.000     ---    5.93   0.000   0.00   0.000    4.05   0.000   0.00   0.000   Alive
-       1  Q1#2      Quadrupole            0.250   0.250    5.57   0.043   0.00   0.000    4.32   0.060   0.00   0.000   Alive
-       2  D#1       Drift                 0.750   0.500    4.32   0.145   0.00   0.000    5.57   0.162   0.00   0.000   Alive
-       3  Q2        Quadrupole            1.250   0.500    4.32   0.266   0.00   0.000    5.57   0.249   0.00   0.000   Alive
-       4  D#2       Drift                 1.750   0.500    5.57   0.368   0.00   0.000    4.32   0.351   0.00   0.000   Alive
-       5  Q1#1      Quadrupole            2.000   0.250    5.93   0.411   0.00   0.000    4.05   0.411   0.00   0.000   Alive
-       6  END       Marker                2.000   0.000    5.93   0.411   0.00   0.000    4.05   0.411   0.00   0.000   Alive
-  Lord Elements:
-       7  Q1        Quadrupole            0.250   0.500    5.57   0.043   0.00     ---    4.32   0.060   0.00     ---   Not_Set
-   Index  name      key                       s       l    beta     phi    eta  orbit     beta     phi    eta  orbit    Track_State
-                                                              a       a      a  x [mm]       b       b      b  y [mm]
-        Values at End of Element:
+    Tao> show lat
+          Values at End of Element:
+     Index  name      key                       s       l    beta     phi    eta  orbit     beta     phi    eta  orbit    Track_State
+                                                                a       a      a  x [mm]       b       b      b  y [mm]
+         0  BEGINNING Beginning_Ele         0.000     ---    5.93   0.000   0.00   0.000    4.05   0.000   0.00   0.000   Alive
+         1  Q1#2      Quadrupole            0.250   0.250    5.57   0.043   0.00   0.000    4.32   0.060   0.00   0.000   Alive
+         2  D#1       Drift                 0.750   0.500    4.32   0.145   0.00   0.000    5.57   0.162   0.00   0.000   Alive
+         3  Q2        Quadrupole            1.250   0.500    4.32   0.266   0.00   0.000    5.57   0.249   0.00   0.000   Alive
+         4  D#2       Drift                 1.750   0.500    5.57   0.368   0.00   0.000    4.32   0.351   0.00   0.000   Alive
+         5  Q1#1      Quadrupole            2.000   0.250    5.93   0.411   0.00   0.000    4.05   0.411   0.00   0.000   Alive
+         6  END       Marker                2.000   0.000    5.93   0.411   0.00   0.000    4.05   0.411   0.00   0.000   Alive
+    Lord Elements:
+         7  Q1        Quadrupole            0.250   0.500    5.57   0.043   0.00     ---    4.32   0.060   0.00     ---   Not_Set
+     Index  name      key                       s       l    beta     phi    eta  orbit     beta     phi    eta  orbit    Track_State
+                                                                a       a      a  x [mm]       b       b      b  y [mm]
+          Values at End of Element:
 
 
     Tao> show ele q1
