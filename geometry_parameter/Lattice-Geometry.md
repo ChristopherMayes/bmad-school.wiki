@@ -55,3 +55,5 @@ Result:
            5   Q1#1        Quadrupole
            1   Q1#2        Quadrupole
 
+Notes:
+* Bmad does not demand that a closed lattice be closed in the sense that the global position at the end of the lattice be the same as the beginning.

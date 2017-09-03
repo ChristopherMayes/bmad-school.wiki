@@ -73,3 +73,7 @@ Simplified lattice:
 
 * flexible patch
 * Reference energy
+
+Notes:
+* Bmad does not demand that the globel position of the multipass_slaves of a multipass_lord be in
+the same position in the global coordinate system.

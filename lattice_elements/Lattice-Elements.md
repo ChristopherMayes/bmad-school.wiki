@@ -4,12 +4,11 @@
 
 Example:
 
-    d: drift, l = 1.2   ! 1.2 m drift space
-    m: marker           ! Marker elements have length
+    d1: drift, l = 1.2   ! 1.2 m drift space called "d1"
+    mk: marker           ! Marker element called "mk".
 
 Notes:
-* List of element types with their associated parameters are in the Bmad manual.
-* Syntax is generally case insensitive (file names are an exception).
+* Marker elements have zero length.
 
 ***
 ### **Quadrupole Elements**
@@ -66,7 +65,7 @@ Notes:
 
  <img src="https://github.com/ChristopherMayes/bmad-school/wiki/lattice_elements/bend.gif" width="600"></img>
 
-**rbends** are "rectangular" shaped bending magnets and **sbends** are "sector" shaped bending magnets.
+If the **e1** and **e2** face angles are zero, **rbends** are "rectangular" shaped bending magnets and **sbends** are "sector" shaped bending magnets.
 
 Main Bend parameters are:
 
@@ -76,7 +75,7 @@ Main Bend parameters are:
 | **rho**    | Bending radius (m).              |
 | **g**      | Bending strength = 1 / rho.      |
 | **l**      | length of element. Note: For an **rbend**, **l**  is the chord length!  |
-| **e1/e2**  | Face rotation angles (radians).  |
+| **e1, e2** | Face rotation angles (radians).  |
 
 Example:
 
