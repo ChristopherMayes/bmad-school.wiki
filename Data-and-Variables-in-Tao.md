@@ -2,16 +2,22 @@ In order to optimize, you must tell Tao what quantities that you want to calcula
 
     &tao_d2_data
         d2_data%name = 'twiss'
-        n_d1_data = 1
+        n_d1_data = 2
     /
     &tao_d1_data
         ix_d1_data = 1
         d1_data%name = 'end'
-        datum( 1) =  'beta.a'     '' '' 'END'   'target'  12.5   1e1
-        datum( 2) =  'alpha.a'    '' '' 'END'   'target'  -1  1e2
-        ...
+        datum( 1) =  'beta.a'     '' '' 'END'   'target'  12.5   1e1  
+        datum( 2) =  'alpha.a'    '' '' 'END'   'target'  -1     1e2
+    / 
+    &tao_d1_data
+        ix_d1_data = 2
+        d1_data%name = 'max'
+        datum( 1) =  'beta.a'    '' 'Q1' 'END'   'max'  100   1e1
+        datum( 2) =  'eta.x'     '' 'Q1' 'END'   'abs_max'  1     1e2
     / 
 
+The first datum means that beta.a at element END should be 12.5 m with a weight of 10. If the model beta function is, say, 20 m at element END, then this datum would contribute 10*(20 - 12.5)^2 to the merit function.
 
 
 
