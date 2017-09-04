@@ -1,11 +1,11 @@
 ### **Particle Phase Space Coordinates**
 
 Given a particle at some point on its trajectory, there is a reference frame on the reference orbit at some **s** value such that
-the particle's position is in the x-y plane with z = 0. The particle's motion can be described using the coordinates as a function of **s**:
+the particle's position is in the x-y plane with z = 0. The particle's particle's position and
+momentum **P** can be described using the coordinates:
 
     (x(s), y(s), Px(s), Py(s), Pz(s), t(s))
 
-where P is the momentum
 
 <img src="https://github.com/ChristopherMayes/bmad-school/wiki/phase_space_coords/local-coords.gif" width="400"></img>
 
@@ -14,7 +14,7 @@ For tracking purposes, canonical phase space coordinates are used:
 
     (x, px, y, py, z, pz)   
 
-[Note convention: Upper case **P** = Unnormalized momentum. Lower case **p** = phase space momentum]
+[Note convention: Upper case **P** = (unnormalized) momentum. Lower case **p** = phase space momentum]
 
 where
 
@@ -35,7 +35,8 @@ where
 Notes:
 * For a bunch of particles at a given **s** position, in general the particles will have differing **t**.
 * If the reference particle has the same &beta; value as a particle, canonical **z** will be the longitudinal distance 
-the particle is with respect to the reference particle.
+the particle is with respect to the reference particle. Positive **z** indicates that the particle
+is in front of the reference particle.
 
 ***
 ###Example###

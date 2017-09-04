@@ -8,12 +8,15 @@ There are three coordinate systems:
 and (X, Z) is the horizontal plane.
 * The **global** coordinate system is not convenient for describing where particles are as they move
 through the lattice. For this the **local** (also called **laboratory**, also called **reference**) curvilinear coordinate 
-system is used to describe particle positions and also to describe the nominal position of the lattice elements.
+system is used to describe particle positions and also to describe the nominal position of the
+lattice elements.
+* Traveling on the **s** curve of the local coordinate system there is imagened to be a **reference particle**.
+Frequently, this reference particle is thought of as describing the center of a bunch of particles.
 * Elements can be shifted from their nominal position ("misalignments"). So to describe things like
 electric and magnetic fields or apertures (which depend upon the elements actual position),
 **element body** coordinates are used. 
 The **element body** coordinates are the coordinates attached to the physical element. Without any "misalignments",
-the **element** coordinates corresponed to the **laboratory** coordinates.
+the **element** coordinates correspond to the **laboratory** coordinates.
 
 ***
 ### **Element Body Coordinate Types
@@ -53,36 +56,37 @@ for a patch element:
 
 The transformation from entrance coordinates to exit coordinate is:
 
-0. Initially the exit coordinates cooincide with the entrance coordinates.
+0. Initially the exit coordinates coincide with the entrance coordinates.
 0. The origin of the exit coordinates is translated by (**x_offset**, **y_offset**, **z_offset**)
 0. The **x_pitch** and **y_pitch** rotations (in radians) are applied. The **x_pitch** rotation rotates the **+z** axis
 towards the **+x** axis (rotation around the +y axis). The **y_pitch** rotation rotates the **+z** axis
 towards the **+y** axis (rotation around the -x axis).
-0. The **tilt** rotation (in radians) rotates the exit coordinates around the +z axis.
+0. The **tilt** rotation (in radians) rotates the exit coordinates around the exit coordinate's +z axis.
 
 <img src="https://github.com/ChristopherMayes/bmad-school/wiki/coordinates/patch.gif" width="600"></img>
 
-Note:
+Notes:
 * For elements like quadrupoles, drifts, etc., the **x_offset**, **y_offset**, **z_offset**, 
   **x_pitch**, **y_pitch**, and **tilt** parameters are used to misalign the element.
-* For elements like quadrupoles, drifts, etc., the misalignment parameters, unlike a **patch** do not affect
+* For elements like quadrupoles, drifts, etc., the misalignment parameters, unlike a **patch**, do not affect
 the reference orbit.
 
 ***
 ### **Laboratory Coordinates Relative to Global Coordinates**
 
-The any given **s** position, the **local** coordinate system is described with respect to the **global** coordinate system
-by 6 parameters:
-* (**X**, **Y**, **Z**) position
+For any given position on the referece orbit, the **local** coordinate system is described with
+respect to the **global** coordinate system by 6 parameters:
+* (**X**, **Y**, **Z**) global position
 * **&theta;** azimuth angle in the (X, Z) plane.
 * **&phi;** elevation angle
 * **&psi;** roll angle.
 
 <img src="https://github.com/ChristopherMayes/bmad-school/wiki/coordinates/global-coords.gif" width="500"></img>
 
-Note:
+Notes:
 * The default is for the beginning of the lattice (s = 0) is to have the local (x, y, z) aligned with the 
 global (X, Y, Z).
+* For a machine that lies in the horizontal plane, **&phi;** and **&psi;** angles are zero
 
 ***
 ### **Example**
@@ -99,21 +103,22 @@ global (X, Y, Z).
     lat: line = (b, p, q)   ! List of lattice elements
     use, lat                ! Line used to construct the lattice
 
-Run Tao with the command
+Save to a file **coordinates.bmad** and run Tao:
 
-    place r11 floor
+    > tao -lat 
+    Tao> place r11 floor
 
 <img src="https://github.com/ChristopherMayes/bmad-school/wiki/coordinates/tao-patch.gif" width="500"></img>
 
+By default, **patch** elements are not drawn.
 
-    Tao> show ele p -floor
-
-    ... ... ...
-
-    Global Floor Coords at End of Element:
-                       X           Y           Z       Theta         Phi         Psi
-    Reference    -0.60184     0.00000     1.35701     0.28540     0.00000     0.00000   ! Position without misalignments
-    Actual       -0.60184     0.00000     1.35701     0.28540     0.00000     0.00000   ! Position with offset/pitch/tilt misalignments
-    delta Ref    -0.47943     0.00000     0.87758     0.78540     0.00000     0.00000   ! Delta with respect to last element
-
-
+    Tao> show lat -floor
+          Values at End of Element:
+     Index  name      key                       s           X           Y           Z       Theta         Phi         Psi
+         0  BEGINNING Beginning_Ele         0.000     0.00000     0.00000     0.00000     0.00000     0.00000     0.00000
+         1  B         Sbend                 0.500    -0.12242     0.00000     0.47943    -0.50000     0.00000     0.00000
+         2  P         Patch                 1.207    -0.60184     0.00000     1.35701     0.28540     0.00000     0.00000
+         3  Q         Quadrupole            1.807    -0.43292     0.00000     1.93274     0.28540     0.00000     0.00000
+         4  END       Marker                1.807    -0.43292     0.00000     1.93274     0.28540     0.00000     0.00000
+     Index  name      key                       s           X           Y           Z       Theta         Phi         Psi
+          Values at End of Element:
