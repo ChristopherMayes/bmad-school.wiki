@@ -1,0 +1,10 @@
+    beginning[beta_a] = 10.   ! m  a-mode beta function
+    beginning[beta_b] = 10.   ! m  b-mode beta function
+    parameter[p0c] = 1e6  ! Set reference momentum * c_light in eV.
+    parameter[geometry] = open      ! or closed
+
+    q1: quad, l = 0.6, k1 = 0.14
+    q2: quad, l = 0.6, b1_gradient = parameter[p0c] * q1[k1] / c_light
+
+    lat: line = (q1, q2)
+    use, lat

@@ -53,7 +53,7 @@ The lattice is looks like:
           Values at End of Element:
 
 Where is the line that was forked to? Bmad creates **branches** to hold the different
-lines. Branches are indexed by number starting from index 0:
+lines. Branches are assigned an index starting from 0:
 
 
     Tao> show branch

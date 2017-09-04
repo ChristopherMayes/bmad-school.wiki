@@ -1,0 +1,9 @@
+parameter[p0c] = 1e9
+parameter[geometry] = closed
+
+d: drift, l = 2
+q1: quad, l = 0.5, k1 = 1, superimpose
+q2: quad, l = 0.5, k1 = -1, superimpose, offset = 1
+
+lat: line = (d)
+use, lat
