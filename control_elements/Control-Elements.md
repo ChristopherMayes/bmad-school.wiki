@@ -23,15 +23,34 @@ Example:
     use, ll
 
     ov1: overlay = {q[k1]: a+b^2, b[g]: 0.1*a+tan(b)}, var = {a, b}
-    ov2: overlay = {q[k1]: 0.7, q[x_offset]: 0.1*k1}, k1
+    ov2: overlay = {q[k1]: 0.7, q[x_offset]: 0.1*k1}, kt
     gr1: group = {b[e1]: 0.4*sqrt(k)}, var = {k}
 
-Start Tao with the command
+* Here overlay **ov1** controls two parameters: The **k1** attribute of element *q* and the *g*
+attribute of element **b**.
 
-      > tao -lat lat.bmad 
+* Overlay **ov1** has two variables called **a** and **b** that are used to control the two
+attributes.
+
+* The formulas for overlay **ov1** that are used to calculate the the values of the two controlled
+attributes
+are **a+b^2** for **q[k1]** and ** 0.1*a+tan(b)** for **b[g]**.
+
+* Since overlay **ov2** also controls **q[k1]**, the value of **q[k1] is the sum of the
+contributions of **ov1** and **ov2**.
+
+* The given "formula" for the control of **q[k1]** by **ov2** is just a constant: **0.7**.
+This is a shorthand notation and the actual formula used is **0.7 * kt**. Note: When
+this shorthand notation is used, only one variable (in this case **kt**) may be used by the overlay.
+
+* The difference between **group** and **overlay elements is explained below.
 
 ***
 ### **Control Element Organization in the Lattice**
+
+Run Tao:
+
+    > tao -lat lat.bmad 
 
     Tao> show lat
           Values at End of Element:
@@ -55,11 +74,6 @@ The list of lattice elements is divided up into two sections
 is elements 0 through 3 .
 * The "lord" section of the lattice are where the overlay and group elements (and other "lord" elements as described elsewhere).
 Here the lord section is elements 4 through 6.
-
-Notes:
-* Group and overlay elements can control other group and overlay elements.
-* A given element parameter may only be controlled by a set of group elements or a set of overlay elements but
-may not be controlled by both group and overlay elements. 
 
 ***
 ### **Examining Controls**
@@ -92,8 +106,8 @@ And
     Controller Lord(s):
        Index   Name                            Attribute           Lord_Type           Expression
            4   OV1                             K1                  Overlay             a+b^2
-           5   OV2                             K1                  Overlay             0.7*K1
-           5   OV2                             X_OFFSET            Overlay             0.1*k1
+           5   OV2                             K1                  Overlay             0.7*KT
+           5   OV2                             X_OFFSET            Overlay             0.1*kT
     
     Lord_status:  Not_a_Lord
     
@@ -106,7 +120,7 @@ When a element parameter is controlled by one or more overlays, the value of the
 for each overlay.
 
     Tao> set ele ov1 a = 0.02
-    Tao> set ele ov2 k1 = 0.01
+    Tao> set ele ov2 kt = 0.01
 
     Tao> show ele q
      Element #                1
@@ -171,6 +185,11 @@ Here you don't care about the value of the sextupole strengths, you only want to
 sextupole strengths by a delta.
 
     raw_xqune_1 : group ={SEX_08W:-.6415E-03*k2, SEX_08E:-.6847E-03*k2,...}, var = {k2}
+
+Notes:
+* Group and overlay elements can control other group and overlay elements.
+* A given element parameter may only be controlled by a set of group elements or a set of overlay elements but
+may not be controlled by both group and overlay elements. 
 
 ***
 ### **Girder Controller**

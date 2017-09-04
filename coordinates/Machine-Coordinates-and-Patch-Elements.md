@@ -5,28 +5,39 @@
 There are three coordinate systems:
 * The **global** (also called **floor**) coordinate system is independent of the accelerator and is 
 "attached" to the building the accelerator is in. Typically, the Y-axis is taken to be pointing vertically up
-and (X, Z) is the horizontal plane. 
-* The **local** (also called **laboratory**, also called **reference**) curvilinear coordinate 
-system describes the nominal position of the lattice elements.
-* The **element body** coordinates are the coordinates attached to the physical element. Without any "misalignments",
+and (X, Z) is the horizontal plane.
+* The **global** coordinate system is not convenient for describing where particles are as they move
+through the lattice. For this the **local** (also called **laboratory**, also called **reference**) curvilinear coordinate 
+system is used to describe particle positions and also to describe the nominal position of the lattice elements.
+* Elements can be shifted from their nominal position ("misalignments"). So to describe things like
+electric and magnetic fields or apertures (which depend upon the elements actual position),
+**element body** coordinates are used. 
+The **element body** coordinates are the coordinates attached to the physical element. Without any "misalignments",
 the **element** coordinates corresponed to the **laboratory** coordinates.
 
+***
+### **Element Body Coordinate Types
+
+For all elements, the element body coordinates has an **entrance** coordinate frame, and an **exit**
+coordinate frame. 
+
+<img src="https://github.com/ChristopherMayes/bmad-school/wiki/coordinates/element-coord-frame.gif" width="600"></img>
+
+There are
+three types of elements:
+* With **straight** elements (like **drift** and **quadrupole**, etc.) the **entrance** and **exit** coordinates are co-linear.
+* With **bend** (**sbend** and **rbend**) elements the entrance and exit coordinates lie on a
+circle. The default transformation from entrance to exit coordinates is a rotation about the **-y** axis. 
+* With **patch** elements the exit coordinates can be arbitrarily positioned with respect to the entrance coordinates
+(see below).
 
 ***
 ### **Construction of the Local Coordinate System**
 
-The element body coordinates has an **entrance** coordinate frame, and an **exit** coordinate frame. There are
-three types of elements:
-* With **straight** (**drift** and **quadrupole**, etc.) elements the **entrance** and **exit** coordinates are co-linear.
-* With **bend** (**sbend** and **rbend**) elements the entrance and exit coordinates lie on a circle. The default axis
-of rotation of the transformation from entrance to exit coordinates is the **-y** axis. 
-* With **patch** elements the exit coordinates can be arbitrarily positioned with respect to the entrance coordinates
-(see next section).
-
-<img src="https://github.com/ChristopherMayes/bmad-school/wiki/coordinates/element-coord-frame.gif" width="600"></img>
-
 The **local** coordinate system is constructed by taking the ordered list of lattice elements and connecting the **exit** frame
 of one element to the **entrance** frame of the next (just like LEGO blocks).
+
+    lat: line = (A, B, C)
 
 <img src="https://github.com/ChristopherMayes/bmad-school/wiki/coordinates/element-stream.gif" width="300"></img>
 
@@ -34,7 +45,13 @@ of one element to the **entrance** frame of the next (just like LEGO blocks).
 ### **Patch Element Parameters**
 
 There are six parameters that are used to set the placement of the **exit** frame relative to the **entrance** frame
-for a patch element. The transformation from entrance coordinates to exit coordinate is:
+for a patch element:
+
+    x_offset, y_offset, z_offset
+    x_pitch, y_pitch
+    tilt
+
+The transformation from entrance coordinates to exit coordinate is:
 
 0. Initially the exit coordinates cooincide with the entrance coordinates.
 0. The origin of the exit coordinates is translated by (**x_offset**, **y_offset**, **z_offset**)

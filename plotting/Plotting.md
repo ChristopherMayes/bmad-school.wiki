@@ -78,7 +78,7 @@ Example place commands:
 ### **Scale a Plot**
 
 		Tao> scale beta 0 20  ! Set y_min = 0, y_max = 20
-		Tao> scale r22 0 20   ! Same as above
+		Tao> scale r22 0 20   ! Same as above if beta plot in r22 region
 		Tao> scale beta       ! Tao will calculate nice bounds
 		Tao> scale all        ! "all" = all plots
 		Tao> scale            ! Same as "scale all"
