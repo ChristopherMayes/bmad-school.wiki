@@ -32,42 +32,13 @@ The columns of an individual datum(i) are a shorthand input of the datum structu
     weight          ! Weight for the merit function term
 
 
-In Tao, these can be shown and used for optimization with:
+In Tao, these can be shown with:
 
     Tao> show dat
     
       Name                                 Using for Optimization
       twiss.end[1:6]                                 Using: 1:6
       twiss.max[1:2]                                 Using: 1:2
-    
-    Tao> veto dat *
-      twiss.end[1:6]                                 Using:
-      twiss.max[1:2]                                 Using:
-    
-    Tao> use dat twiss.end[1:4]
-      twiss.end[1:6]                                 Using: 1:4
-      twiss.max[1:2]                                 Using:
-
-Their contribution to the merit function can be seen with:
-
-    Tao> show top
-    
-    ! Top 10
-    
-    Constraints                     Ref_Ele    Start_Ele    Ele/S     Target      Value      Merit     Max
-    twiss.end[3]  beta.b <target>                         END       1.250E+01   1.744E+00  1.16E+03
-    twiss.end[4]  alpha.b <target>                        END      -1.000E+00  -4.705E-01  2.80E+01
-    twiss.end[1]  beta.a <target>                         END       1.250E+01   1.189E+01  3.69E+00
-    twiss.end[2]  alpha.a <target>                        END      -1.000E+00  -1.174E+00  3.03E+00
-    Constraints                     Ref_Ele    Start_Ele    Ele/S     Target      Value      Merit     Max
-    
-     figure of merit: 1.191577E+03
-    
-    List of non-zero contributors to the Merit Function:
-    Name                                          Merit           Sigma [= sqrt(Chi^2/N)]
-    twiss.end                                     1.1916E+03      5.3935E+00
-
-
 
 ***
 # Variables
@@ -149,7 +120,6 @@ Will then bind these variables to the keyboard keys 1-9, Q-O in single mode. For
     11>>111>>11qq>>>11
 
 Enters single mode, and 1 raises the variable quad[1] by 1e-2, and q (the key under 1 on the keyboard) lowers it. The > and < signs change the default step by a factor of 2 or 1/2, which is useful when you would like the keys to make larger or smaller steps. The '11>>111>>11qq>>>11' is a history of what was pressed. 
-
 
 
 
