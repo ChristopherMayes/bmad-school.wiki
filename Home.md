@@ -20,7 +20,7 @@
 
 ### **Linear FFAG:**
 * [Lecture slides](ffag/JSBerg-170907.pdf)
-* [Exercise 1](ffag/ex1)
+* Exercise 1: [tao.init](ffag/ex1/tao.init) [tao.startup](ffag/ex1/tao.startup) [cell.bmad](ffag/ex1/cell.bmad)
 
 ### **Exercises**
 
