@@ -43,7 +43,6 @@ Tao offers several optimizers
     lmdif ! Variant of lmdif that does not build the derivative matrix separately
     de   !Differential evolution genetic optimization algorithm. The advantage of this optimizer
 is that it looks for global minimum.
-
-set global optimizer = 
+    svd ! Forms a pseudo-inverse matrix a from singular value decomposition of the derivative matrix, 
 
 
