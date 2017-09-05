@@ -1,7 +1,7 @@
 # **Welcome to the bmad-school wiki!**
 
 ### **Talks:** 
-* [Introduction to Bmad & Tao Talk](files/Bmad-Tao-Intro.pdf)
+* [Introduction to Bmad & Tao Talk](files/Bmad-Tao-Intro.pptx)
 * [Linear FFAG Design](ffag/JSBerg-170907.pdf)
 
 ### **Bmad / Tao Concepts:**
