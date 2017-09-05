@@ -74,5 +74,35 @@ Variables can also have mixed properties, as in:
     var(1:4)%low_lim = -50, -50, -.1, .2
     var(1:4)%high_lim = 50,  50,  .1, .8
 
+Variable properties can also be changed within Tao. For example, 
+
+    Tao> set var quad[1:4]|low_lim = -1
+
+will set the lower limit for the first four quads.
+
+
+
+***
+## Key bound variables
+
+An alternative use for variables is to bind them to keys on the keyboard for use in Tao's 'Single Mode'. The two properties to set are %key_bound and %key_delta. In the input file, adding these properties as:
+
+    &tao_var
+      v1_var%name = 'quad'
+      ...
+      default_key_bound = T
+      default_key_bound = 1e-2
+    /
+
+Will then bind these variables to the keyboard keys 1-9, Q-O in single mode. For example,
+
+    Tao> single
+    Entering Single Mode...
+    11>>111>>11qq>>>11
+
+Enters single mode, and 1 raises the variable quad[1] by 1e-2, and q (the key under 1 on the keyboard) lowers it. The > and < signs change the default step by a factor of 2 or 1/2, which is useful when you would like the keys to make larger or smaller steps. The '11>>111>>11qq>>>11' is a history of what was pressed. 
+
+
+
 
 
