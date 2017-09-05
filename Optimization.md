@@ -41,8 +41,7 @@ Tao offers several optimizers
 
     lm    ! Levenburg-Marquardt algorithm as implemented in Numerical Recipes. 
     lmdif ! Variant of lmdif that does not build the derivative matrix separately
-    de   !Differential evolution genetic optimization algorithm. The advantage of this optimizer
-is that it looks for global minimum.
-    svd ! Forms a pseudo-inverse matrix a from singular value decomposition of the derivative matrix, 
+    de    ! Differential evolution genetic optimization algorithm.
+    svd   ! Forms a pseudo-inverse matrix a from singular value decomposition of the derivative matrix.
 
 
