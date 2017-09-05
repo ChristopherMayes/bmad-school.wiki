@@ -44,4 +44,21 @@ Tao offers several optimizers
     de    ! Differential evolution genetic optimization algorithm.
     svd   ! Forms a pseudo-inverse matrix a from singular value decomposition of the derivative matrix.
 
+These are chosen with the set command:
 
+    Tao> set global optimizer = de
+
+## Run
+
+    Tao> run
+    Optimizing with: de
+    Type ``.'' to stop the optimizer before it's finished.
+    Differential evolution optimizer, population: 30
+    ****************************************************
+     So far the minimum is   1.191577E+03
+    ****************************************************
+    ****************************************************
+     So far the minimum is   1.162380E+03
+    ****************************************************
+    ****************************************************
+     So far the minimum is   1.090154E+03
