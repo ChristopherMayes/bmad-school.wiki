@@ -18,7 +18,7 @@
 * [Forking Lines](Forking-Lines)
 * [Tracking Methods](Tracking-Methods)
 * [Data & Variables in Tao](Data-and-Variables-in-Tao)
-* [Optimization]
+* [[Optimization]]
 
 ### **Exercises**
 
