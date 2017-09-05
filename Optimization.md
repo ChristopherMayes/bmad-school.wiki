@@ -48,6 +48,22 @@ These are chosen with the set command:
 
     Tao> set global optimizer = de
 
+Generally speaking, 'lm' and 'lmdif' are useful for local optimization, and 'de' is useful for global optimization. The 'svd' method is useful for nearly-linear problems, such as orbit correction. 
+
+The 'de' optimizer often needs to take coarser steps than the lm optimizers. The %step is a property of the variable. This coarseness is governed by the 'de_lm_step_ratio' with the set command:
+
+    set global de_lm_step_ratio = 1000
+
+Often the user needs to play with this number quite a bit. An alias makes this easy:
+
+    alias sde set global de_lm_step_ratio = [[1]]
+
+So that the previous statement is simply:
+
+    sde 1000
+
+
+
 ## Run
 
     Tao> run
