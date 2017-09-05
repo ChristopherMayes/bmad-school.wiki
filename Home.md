@@ -2,6 +2,7 @@
 
 ### **Talks:** 
 * [Introduction to Bmad & Tao Talk](files/Bmad-Tao-Intro.pptx)
+* [Linear FFAG Design](ffag/JSBerg-170907.pdf)
 
 ### **Bmad / Tao Concepts:**
 * [Introduction to Bmad & Tao Example](Simple-Bmad-lattice)
@@ -18,14 +19,9 @@
 * [Tracking Methods](Tracking-Methods)
 * [Data & Variables in Tao](Data-and-Variables-in-Tao)
 
-### **Linear FFAG:**
-* [Lecture slides](ffag/JSBerg-170907.pdf)
-* Exercise 1: [tao.init](ffag/ex1/tao.init) [tao.startup](ffag/ex1/tao.startup) [cell.bmad](ffag/ex1/cell.bmad)
-* Exercise 2: [tao.init](ffag/ex2/tao.init) [tao.startup](ffag/ex2/tao.startup) [geom-1.bmad](ffag/ex2/geom-1.bmad) [geom-2.bmad](ffag/ex2/geom-2.bmad) [geom-3.bmad](ffag/ex2/geom-3.bmad) [geom-4.bmad](ffag/ex2/geom-4.bmad) [geom-5.bmad](ffag/ex2/geom-5.bmad) [geom-6.bmad](ffag/ex2/geom-6.bmad)
-* Exercise 3: [tao.init](ffag/ex3/tao.init) [tao.startup](ffag/ex3/tao.startup) [cell.bmad](ffag/ex3/cell.bmad)
-
 ### **Exercises**
 
 * [Optics matching](Exercise-Optics-matching)
-
-
+* Linear FFAG, exercise 1: [tao.init](ffag/ex1/tao.init) [tao.startup](ffag/ex1/tao.startup) [cell.bmad](ffag/ex1/cell.bmad)
+* Linear FFAG, exercise 2: [tao.init](ffag/ex2/tao.init) [tao.startup](ffag/ex2/tao.startup) [geom-1.bmad](ffag/ex2/geom-1.bmad) [geom-2.bmad](ffag/ex2/geom-2.bmad) [geom-3.bmad](ffag/ex2/geom-3.bmad) [geom-4.bmad](ffag/ex2/geom-4.bmad) [geom-5.bmad](ffag/ex2/geom-5.bmad) [geom-6.bmad](ffag/ex2/geom-6.bmad)
+* Linear FFAG, exercise 3: [tao.init](ffag/ex3/tao.init) [tao.startup](ffag/ex3/tao.startup) [cell.bmad](ffag/ex3/cell.bmad)
