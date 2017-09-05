@@ -1,6 +1,6 @@
 ## Setup with the 'use' and 'veto' commands
 
-To optimize we need to specify how to construct a merit function, and what variables to use that change the merit function. The merit function is constructed from individual datums, defined in the init file as described in [Data & Variables in Tao](Data-and-Variables-in-Tao). These datums are flagged for use in the merit function with the 'use' and 'veto' commands as:
+To optimize we need to specify how to construct a merit function, and what variables to use that change the merit function. The merit function is constructed from individual datums, defined in the init file as described in [Data & Variables in Tao](Data-and-Variables-in-Tao) and the Tao manual. These datums are flagged for use in the merit function with the 'use' and 'veto' commands as:
     
     Tao> veto dat *
       twiss.end[1:6]                                 Using:
