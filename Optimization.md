@@ -1,3 +1,5 @@
+## Setup with the 'use' and 'veto' commands
+
 To optimize we need to specify how to construct a merit function, and what variables to use that change the merit function. The merit function is constructed from individual datums, defined in the init file as described in [Data & Variables in Tao](Data-and-Variables-in-Tao). These datums are flagged for use in the merit function with the 'use' and 'veto' commands as:
     
     Tao> veto dat *
@@ -34,6 +36,14 @@ The use command works similarly with variables:
     Tao> veto var quad[2,3]
       quad[1:6]                                      Using: 1 4:6
 
+## Optimizer selection
+Tao offers several optimizers
 
+    lm    ! Levenburg-Marquardt algorithm as implemented in Numerical Recipes. 
+    lmdif ! Variant of lmdif that does not build the derivative matrix separately
+    de   !Differential evolution genetic optimization algorithm. The advantage of this optimizer
+is that it looks for global minimum.
+
+set global optimizer = 
 
 
