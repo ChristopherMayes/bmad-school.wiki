@@ -1,0 +1,38 @@
+&tao_design_lattice
+ n_universes = 11
+ design_lattice(1:11)%file = 
+  'cell.bmad@cell' 'cell.bmad@cell' 'cell.bmad@cell' 'cell.bmad@cell' 'cell.bmad@cell'
+  'cell.bmad@cell' 'cell.bmad@cell' 'cell.bmad@cell' 'cell.bmad@cell' 'cell.bmad@cell'
+  'cell.bmad@cell'
+/
+
+&tao_template_plot
+ plot%name = 'all_orbits'
+ plot%n_graph = 1
+ plot%x_axis_type = 's'
+ plot%autoscale_y = t
+/
+
+&tao_template_graph
+ graph_index=1
+ graph%n_curve=11
+ curve(1:11)%data_type = 'orbit.x' 'orbit.x' 'orbit.x' 'orbit.x' 'orbit.x' 'orbit.x' 'orbit.x' 'orbit.x' 'orbit.x' 'orbit.x' 'orbit.x'
+ curve(1:11)%ix_universe = 1 2 3 4 5 6 7 8 9 10 11
+ curve(1:11)%legend_text = '10 MeV' '11 MeV' '12 MeV' '13 MeV' '14 MeV' '15 MeV' '16 MeV' '17 MeV' '18 MeV' '19 MeV' '20 MeV'
+/
+
+&tao_template_plot
+ plot%name = 'tune'
+ plot%n_graph = 1
+ plot%x_axis_type = 'lat'
+ plot%n_graph = 1
+ plot%x%min = -0.33381762648506844
+ plot%x%max = 0.3336721723516679
+/
+
+&tao_template_graph
+ graph_index=1
+ graph%n_curve=2
+ curve(1:2)%data_type_x='beam_start[pz]' 'beam_start[pz]'
+ curve(1:2)%data_type='tune.a[0]/twopi' 'tune.b[0]/twopi'
+/
