@@ -35,6 +35,8 @@ Variables must be defined in order to optimize. The simplest possible variable d
       ! var(1:)%ele_name = 'Q1', 'Q2', 'Q3', 'Q4', 'Q5', 'Q6'
     /
 
+This will search the lattice of all quadrupole key elements, and control their 'k1' attribute with a step of 1e-4.
+
 In tao you will then see (if the elements exist) the variables in a short notation:
 
     Tao> sho var
@@ -55,14 +57,22 @@ or a more detailed list:
          6  Q6[K1]                  8.6924-311    0.0000E+00    0.0000E+00       F
      Index  Controlled Attributes(s)    Meas         Model        Design  Useit_opt
 
-A tao_var is thus an array of variables, each of which can have individually set attributes. Type: 
+A tao_var is an array of variables, each of which can have individually set attributes. Type: 
 
     Tao> sho var quad[2]
     %ele_name         = Q2
     %attrib_name      = K1
     ...
 
-to see a complete list 
+to see a complete list. Prepending: 'default_' in front of any of these in the variable definition will flag all variables to have the same property, like 'k1'. 
+
+Variables can also have mixed properties, as in:
+
+    var(1:4)%ele_name = 'FF.Qua01',  'FF.Qua02',  'FF.Qua02',  'O_quad_length'
+    var(1:4)%attribute = 'b1_gradient', 'b1_gradient', 'x_offset', 'f'
+    var(1:4)%key_delta = 0.1, 0.1, 0.0001, .01
+    var(1:4)%low_lim = -50, -50, -.1, .2
+    var(1:4)%high_lim = 50,  50,  .1, .8
 
 
 
