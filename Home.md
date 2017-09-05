@@ -21,6 +21,8 @@
 ### **Linear FFAG:**
 * [Lecture slides](ffag/JSBerg-170907.pdf)
 * Exercise 1: [tao.init](ffag/ex1/tao.init) [tao.startup](ffag/ex1/tao.startup) [cell.bmad](ffag/ex1/cell.bmad)
+* Exercise 2: [tao.init](ffag/ex2/tao.init) [tao.startup](ffag/ex2/tao.startup) [geom-1.bmad](ffag/ex1/geom-1.bmad) [geom-2.bmad](ffag/ex1/geom-2.bmad) [geom-3.bmad](ffag/ex1/geom-3.bmad) [geom-4.bmad](ffag/ex1/geom-4.bmad) [geom-5.bmad](ffag/ex1/geom-5.bmad) [geom-6.bmad](ffag/ex1/geom-6.bmad)
+* Exercise 3: [tao.init](ffag/ex3/tao.init) [tao.startup](ffag/ex3/tao.startup) [cell.bmad](ffag/ex3/cell.bmad)
 
 ### **Exercises**
 
