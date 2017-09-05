@@ -18,6 +18,10 @@
 * [Tracking Methods](Tracking-Methods)
 * [Data & Variables in Tao](Data-and-Variables-in-Tao)
 
+### **Linear FFAG:**
+* [Lecture slides](ffag/JSBerg-170907.pdf)
+* [Exercise 1](ffag/ex1)
+
 ### **Exercises**
 
 * [Optics matching](Exercise-Optics-matching)
