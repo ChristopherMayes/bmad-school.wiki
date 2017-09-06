@@ -29,3 +29,7 @@
 
 * [Forking Lines](Forking-Lines)
 * [Tracking Methods](Tracking-Methods)
+
+### **Bmad Lattices**
+
+* [Bmad Lattices](Bmad-Lattices.md)

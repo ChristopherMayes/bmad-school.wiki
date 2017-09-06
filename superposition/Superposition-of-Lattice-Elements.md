@@ -28,7 +28,9 @@ and the superimposed element is placed at that position shifted by a specified o
     lat: line = (q, d)   ! List of lattice elements
     use, lat             ! Line used to construct the lattice
 
-Result:
+Save the lattice to a file "superimpose.bmad" and run:
+
+    > tao -lat superimpose.bmad
 
     Tao> show lat
           Values at End of Element:
@@ -125,8 +127,10 @@ A more complicated example involving superposition of an element with finite len
     lat: line = (Q, D)
     use, lat
 
-Gives:
+Save the lattice to a file "superimpose2.bmad" and run:
 
+    > tao -lat superimpose2.bmad
+ 
     Tao> show lat
           Values at End of Element:
      Index  name      key                       s       l    beta     phi    eta  orbit     beta     phi    eta  orbit    Track_State

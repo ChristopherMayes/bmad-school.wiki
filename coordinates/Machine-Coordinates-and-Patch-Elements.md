@@ -103,9 +103,9 @@ global (X, Y, Z).
     lat: line = (b, p, q)   ! List of lattice elements
     use, lat                ! Line used to construct the lattice
 
-Save to a file **coordinates.bmad** and run Tao:
+Save to a file **coords.bmad** and run Tao:
 
-    > tao -lat 
+    > tao -lat coords.bmad
     Tao> place r11 floor
 
 <img src="https://github.com/ChristopherMayes/bmad-school/wiki/coordinates/tao-patch.gif" width="500"></img>

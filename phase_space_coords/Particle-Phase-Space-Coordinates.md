@@ -58,9 +58,11 @@ Example lattice:
     lat: line = (b, q)      ! List of lattice elements
     use, lat                ! Line used to construct the lattice
 
-Running Tao shows:
+Save the lattice to a file "phase_space.bmad" and run Tao:
 
 <img src="https://github.com/ChristopherMayes/bmad-school/wiki/phase_space_coords/phase0.gif" width="600"></img>
+
+    > tao -lat phase_space.bmad
 
     Tao> change beam_start px 0.04
                Old           New    Old-Design    New-Design         Delta
@@ -125,7 +127,9 @@ Notes:
 * For a **lcavity** phi0 = 0 corresponds to peak acceleration.
 * For an **rfcavity** phi0 = 0.25 corresponds to peak acceleration.
 
-Result:
+Save the lattice to a file "cavity.bmad" and run Tao: 
+
+    > tao -lat cavity.bmad
 
     Tao> show ele 3
     Element #                3
