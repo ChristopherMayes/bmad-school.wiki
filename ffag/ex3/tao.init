@@ -86,3 +86,19 @@
  datum(1:2)%merit_type = 'min' 'max'
 /
 
+&tao_d2_data
+ d2_data%name = 'fit2'
+ universe = "11"
+ n_d1_data = 1
+/
+
+&tao_d1_data
+ ix_d1_data = 1
+ d1_data%name = 'center'
+ default_weight = 1.0
+ ix_min_data = 1
+ ix_max_data = 1
+ datum(1)%data_type = 'expression: 0.5*(1@data::fit.orbit[1]+11@data::fit.orbit[2])'
+ datum(1)%meas = 0.0
+ datum(1)%good_user = f
+/

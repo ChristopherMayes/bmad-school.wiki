@@ -1,0 +1,22 @@
+This is a very simple ERL example. Please download the following:
+
+[tao.init](example_erl/tao.init)
+
+[lat.bmad](example_erl/lat.bmad)
+
+[tao_plot.init](example_erl/tao_plot.init)
+
+[tao.startup](example_erl/tao.startup)
+
+[Setup.tao](example_erl/Setup.tao)
+
+The tao.init file assigns keys to control the RF phase, and Length L, r56, and t566 of the return arc. 
+
+    Tao> sho key
+     Ix  Name      Attrib               Value         Value0          Delta Opt
+      1  phase[1]  O_PHASE[PHIDEG]     1.0000         1.0000         1.0000       F
+      2  L[1]      T1[L]               2.4214         2.4214         0.0010       F
+      3  r56[1]    T1[TT56]            0.2340         0.2340         0.1000       F
+      4  t566[1]   T1[TT566]           0.5670         0.5670        10.0000       F
+
+
