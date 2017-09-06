@@ -1,3 +1,4 @@
+
 ### **Superposition of Lattice Elements**
 
 Superposition is used when elements overlap spatially. In such a case Bmad creates **slave** elements that will be tracked through
@@ -8,7 +9,7 @@ and **lord** elements that represent the individual elements.
 ***
 ### **Example 1**
 
-To superimpose an element you need to specifiy where the element is placed. To do this, a reference position is specified
+To superimpose an element you need to specify where the element is placed. To do this, a reference position is specified
 and the superimposed element is placed at that position shifted by a specified offset.
 
 <img src="https://github.com/ChristopherMayes/bmad-school/wiki/superposition/superimpose.gif" width="500"></img>

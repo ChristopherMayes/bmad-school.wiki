@@ -1,31 +1,15 @@
-     beginning[beta_a] = 10.   ! m  a-mode beta function
-    beginning[beta_b] = 10.   ! m  b-mode beta function
+    beginning[beta_a] = 100.   ! m  a-mode beta function
+    beginning[beta_b] = 100.   ! m  b-mode beta function
     beginning[p0c] = 10e6   ! eV   
 
     parameter[geometry] = open      ! or closed
 
-    inj_d: drift, l = 2
-    dump_d: drift, l = 1
+    cavity: lcavity, l = 1, voltage = 10e6
 
-    l_bend0: sbend, l = 0.1, angle = -pi/4
-    l_bend1: sbend, l = 0.1, angle = -pi/40
-    lc1: lcavity, l = 5, voltage = 90e6
-
-    da0: drift, l = 0.5
-    a_bend0: sbend, l = 0.1, angle = pi/2 + pi/40
-    da1: drift, l = 2
-    a_bend1: sbend, l = 0.1, angle = pi/2
-    da2: drift, l = lc1[l]+2*da0[l]
-
-    a_patch: patch, flexible = T
-    d_patch: patch, x_pitch = pi/4
-
-    injector: line = (inj_d)
-    linac: line[multipass] = (l_bend0, lc1, l_bend1)
-    arc: line = (da0, a_bend0, da1, a_bend1, da2, a_bend1, da1, a_bend0, da0)
-    dump: line = (dump_d)
-
-    erl: line = (injector, linac, arc, a_patch, linac, d_patch, dump) 
+    linac: line[multipass] = (cavity)
+    erl: line = (linac, linac) 
     use, erl
 
     expand_lattice
+
+    cavity\2[phi0_multipass] = 0.5

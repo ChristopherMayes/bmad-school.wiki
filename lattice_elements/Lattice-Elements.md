@@ -26,8 +26,10 @@ Example:
     lat: line =	(q1, q2)
     use, lat
 
-Can either set the quadrupole field gradient (via b1_gradient) or the normalized gradiant (via k1).
+Put this lattice into a file called "quad.bmad" and run Tao:
 
+
+    > tao -lat quad.bmad
 
     Tao> show ele 2
      Element #                2
@@ -38,7 +40,7 @@ Can either set the quadrupole field gradient (via b1_gradient) or the normalized
     
      Attribute values [Only non-zero/non-default values shown]:
         1   L                            =  6.0000000E-01 m
-        4   K1                           =  1.4000000E-01 1/m^2
+        4   K1                           =  1.4000000E-01 1/m^2    ! Same as Q1 !!!
        13   SPIN_FRINGE_ON               =  T (1)
        31   L_HARD_EDGE                  =  6.0000000E-01 m
        45   B1_GRADIENT                  =  4.6698973E-04 T/m
@@ -50,8 +52,10 @@ Can either set the quadrupole field gradient (via b1_gradient) or the normalized
              FIELD_MASTER                 =  T
 
 
+This illustrates that the quadrupole field gradient can be set using the normalized gradient **k1**
+or the "unnormalized" field itself using **b1_gradient**. 
 
-Roughly, the angular deflection an on-energy particle with offset x from the centerline feels going through the quad is
+Roughly, the angular deflection an on-energy particle with offset x from the center line feels going through the quad is
 
     delta x' = k1 * l
 

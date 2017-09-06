@@ -9,6 +9,4 @@
 1. [Superposition](Superposition-of-Lattice-Elements)
 1. [Multipass](Multipass)
 1. [Lattice Geometry](Lattice-Geometry)
-1. [Forking Lines](Forking-Lines)
-1. [Tracking Methods](Tracking-Methods)
 1. [Data & Variables in Tao](Data-and-Variables-in-Tao)
