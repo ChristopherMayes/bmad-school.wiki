@@ -23,7 +23,7 @@ Example:
     use, ll
 
     ov1: overlay = {q[k1]: a+b^2, b[g]: 0.1*a+tan(b)}, var = {a, b}
-    ov2: overlay = {q[k1]: 0.7, q[x_offset]: 0.1*k1}, k1
+    ov2: overlay = {q[k1]: 0.7, q[x_offset]: 0.1*kt}, var={kt}
     gr1: group = {b[e1]: 0.4*sqrt(k)}, var = {k}
 
 * Here overlay **ov1** controls two parameters: The **k1** attribute of element *q* and the *g*
