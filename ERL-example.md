@@ -25,3 +25,9 @@ The tao.init file assigns keys to control the RF phase, and Length L, r56, and t
       3  r56[1]    T1[TT56]            0.2340         0.2340         0.1000       F
       4  t566[1]   T1[TT566]           0.5670         0.5670        10.0000       F
 
+***
+Try adding energy loss to the arc by adding the following element to the arc line:
+    
+    ! Trick to lower energy in the beam
+    eloss: rfcavity, L = 0.01, phi0 = 0.25, voltage = -1e6, rf_frequency = freq
+
