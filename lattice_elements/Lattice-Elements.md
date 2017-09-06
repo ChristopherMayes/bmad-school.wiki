@@ -55,9 +55,9 @@ Put this lattice into a file called "quad.bmad" and run Tao:
 This illustrates that the quadrupole field gradient can be set using the normalized gradient **k1**
 or the "unnormalized" field itself using **b1_gradient**. 
 
-Roughly, the angular deflection an on-energy particle with offset x from the center line feels going through the quad is
+Roughly, the angular deflection an on-energy particle with offset delta_x from the center line feels going through the quad is
 
-    delta x' = k1 * l
+    delta x' = k1 * L * delta_x
 
 Notes:
 * Positive k1 gives focusing in the horizontal plane and defocusing in the vertical plane.
