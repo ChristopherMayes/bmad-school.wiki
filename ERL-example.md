@@ -20,3 +20,5 @@ The tao.init file assigns keys to control the RF phase, and Length L, r56, and t
       4  t566[1]   T1[TT566]           0.5670         0.5670        10.0000       F
 
 
+<img src="https://github.com/ChristopherMayes/bmad-school/wiki/example_erl/erl_example_layout.png" width="500"></img>
+
