@@ -32,4 +32,4 @@
 
 ### **Bmad Lattices**
 
-* [Bmad Lattices](Bmad-Lattices.md)
+* [Bmad Lattices](Bmad-Lattices)
