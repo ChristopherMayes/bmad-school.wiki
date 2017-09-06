@@ -1,3 +1,4 @@
+
 ### **Superposition of Lattice Elements**
 
 Superposition is used when elements overlap spatially. In such a case Bmad creates **slave** elements that will be tracked through
@@ -8,7 +9,7 @@ and **lord** elements that represent the individual elements.
 ***
 ### **Example 1**
 
-To superimpose an element you need to specifiy where the element is placed. To do this, a reference position is specified
+To superimpose an element you need to specify where the element is placed. To do this, a reference position is specified
 and the superimposed element is placed at that position shifted by a specified offset.
 
 <img src="https://github.com/ChristopherMayes/bmad-school/wiki/superposition/superimpose.gif" width="500"></img>
@@ -27,7 +28,9 @@ and the superimposed element is placed at that position shifted by a specified o
     lat: line = (q, d)   ! List of lattice elements
     use, lat             ! Line used to construct the lattice
 
-Result:
+Save the lattice to a file "superimpose.bmad" and run:
+
+    > tao -lat superimpose.bmad
 
     Tao> show lat
           Values at End of Element:
@@ -124,8 +127,10 @@ A more complicated example involving superposition of an element with finite len
     lat: line = (Q, D)
     use, lat
 
-Gives:
+Save the lattice to a file "superimpose2.bmad" and run:
 
+    > tao -lat superimpose2.bmad
+ 
     Tao> show lat
           Values at End of Element:
      Index  name      key                       s       l    beta     phi    eta  orbit     beta     phi    eta  orbit    Track_State

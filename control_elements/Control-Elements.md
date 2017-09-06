@@ -48,9 +48,9 @@ this shorthand notation is used, only one variable (in this case **kt**) may be 
 ***
 ### **Control Element Organization in the Lattice**
 
-Run Tao:
+Save the above lattice to a file "control.bmad" and run Tao:
 
-    > tao -lat lat.bmad 
+    > tao -lat control.bmad 
 
     Tao> show lat
           Values at End of Element:

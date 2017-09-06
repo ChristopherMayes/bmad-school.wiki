@@ -10,7 +10,7 @@ and (X, Z) is the horizontal plane.
 through the lattice. For this the **local** (also called **laboratory**, also called **reference**) curvilinear coordinate 
 system is used to describe particle positions and also to describe the nominal position of the
 lattice elements.
-* Traveling on the **s** curve of the local coordinate system there is imagened to be a **reference particle**.
+* Traveling on the **s** curve of the local coordinate system there is imagined to be a **reference particle**.
 Frequently, this reference particle is thought of as describing the center of a bunch of particles.
 * Elements can be shifted from their nominal position ("misalignments"). So to describe things like
 electric and magnetic fields or apertures (which depend upon the elements actual position),
@@ -74,7 +74,7 @@ the reference orbit.
 ***
 ### **Laboratory Coordinates Relative to Global Coordinates**
 
-For any given position on the referece orbit, the **local** coordinate system is described with
+For any given position on the reference orbit, the **local** coordinate system is described with
 respect to the **global** coordinate system by 6 parameters:
 * (**X**, **Y**, **Z**) global position
 * **&theta;** azimuth angle in the (X, Z) plane.
@@ -103,9 +103,9 @@ global (X, Y, Z).
     lat: line = (b, p, q)   ! List of lattice elements
     use, lat                ! Line used to construct the lattice
 
-Save to a file **coordinates.bmad** and run Tao:
+Save to a file **coords.bmad** and run Tao:
 
-    > tao -lat 
+    > tao -lat coords.bmad
     Tao> place r11 floor
 
 <img src="https://github.com/ChristopherMayes/bmad-school/wiki/coordinates/tao-patch.gif" width="500"></img>

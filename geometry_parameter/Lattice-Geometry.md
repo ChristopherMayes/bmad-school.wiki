@@ -1,6 +1,6 @@
 The **parameter[geometry]** parameter in a lattice file sets the lattice topology to:
 
-* **open**: For Twiss and reference orbit calculations Bmad uses the inital Twiss and orbit settings in the lattice for the beginning of the lattice and
+* **open**: For Twiss and reference orbit calculations Bmad uses the initial Twiss and orbit settings in the lattice for the beginning of the lattice and
 propagates them to the end of the lattice (like you would do for a linac). 
 * **closed**: For Twiss and reference orbit calculations, Bmad calculates the periodic solution (like you would in a storage ring). 
 Bmad will ignore Twiss and orbit settings.
