@@ -9,7 +9,14 @@ Let's start with a 10 MeV beam:
     parameter[geometry] = open
     parameter[e_tot] = 10e6
 
-and write tao.init and lattice files to do the following
+and write tao.init and lattice files to do the following.
+
+To make the plots look as below, use this file:
+[tao_plot.init](example1/tao_plot.init)
+
+and initialize tao as:
+
+    tao -plot tao_plot.init
 
 ***
 1) Make a 5 m long section, and place 10 cm long quads similar to
