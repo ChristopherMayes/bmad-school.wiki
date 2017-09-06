@@ -121,5 +121,11 @@ Will then bind these variables to the keyboard keys 1-9, Q-O in single mode. For
 
 Enters single mode, and 1 raises the variable quad[1] by 1e-2, and q (the key under 1 on the keyboard) lowers it. The > and < signs change the default step by a factor of 2 or 1/2, which is useful when you would like the keys to make larger or smaller steps. The '11>>111>>11qq>>>11' is a history of what was pressed. 
 
+To quit single mode, type upper case Z:
+
+    Z
+    Entering line mode...
+    
+    Tao> 
 
 
