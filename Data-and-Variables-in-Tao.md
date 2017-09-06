@@ -110,7 +110,7 @@ An alternative use for variables is to bind them to keys on the keyboard for use
       v1_var%name = 'quad'
       ...
       default_key_bound = T
-      default_key_bound = 1e-2
+      default_key_delta = 1e-2
     /
 
 Will then bind these variables to the keyboard keys 1-9, Q-O in single mode. For example,
