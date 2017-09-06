@@ -15,6 +15,7 @@
 * [Superposition](Superposition-of-Lattice-Elements)
 * [Multipass](Multipass)
 * [Lattice Geometry](Lattice-Geometry)
+* [Tao initialization](Tao-initialization)
 * [Data & Variables in Tao](Data-and-Variables-in-Tao)
 * [[Optimization]]
 
