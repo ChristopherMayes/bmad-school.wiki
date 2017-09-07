@@ -18,9 +18,9 @@
     lat: line = (d, b, q)
     use, lat
 
-Using the above as content, create a file 'lat.bmad' and run tao on the command line:
+Using the above as content, create a file 'mdb.bmad' and run tao on the command line:
 
-     > tao -lat lat.bmad
+     > tao -lat mdb.bmad
 
 ***
 ### **Changing Model Parameters**
